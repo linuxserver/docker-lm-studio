@@ -172,5 +172,6 @@ init_diagram: |
   "lm-studio:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "02.11.26:", desc: "Update OpenCode to v2, replace opencode-lmstudio plugin with opencode-models-discovery, migrate stock configs."}
   - {date: "22.06.26:", desc: "Initial release."}
