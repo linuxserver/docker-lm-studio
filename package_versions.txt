@@ -1,14 +1,14 @@
 NAME                                                                                 VERSION                                                  TYPE                           
 @acemir/cssom                                                                        0.9.33                                                   npm                             
 @agentclientprotocol/sdk                                                             2.1.0                                                    npm                             
-@ai-sdk/amazon-bedrock                                                               5.0.154                                                  npm                             
-@ai-sdk/anthropic                                                                    4.0.114                                                  npm                             
-@ai-sdk/gateway                                                                      4.0.162                                                  npm                             
-@ai-sdk/google                                                                       4.0.132                                                  npm                             
-@ai-sdk/google-vertex                                                                5.0.154                                                  npm                             
-@ai-sdk/mistral                                                                      4.0.94                                                   npm                             
-@ai-sdk/openai                                                                       4.0.129                                                  npm                             
-@ai-sdk/openai-compatible                                                            3.0.99                                                   npm                             
+@ai-sdk/amazon-bedrock                                                               5.0.155                                                  npm                             
+@ai-sdk/anthropic                                                                    4.0.115                                                  npm                             
+@ai-sdk/gateway                                                                      4.0.163                                                  npm                             
+@ai-sdk/google                                                                       4.0.133                                                  npm                             
+@ai-sdk/google-vertex                                                                5.0.155                                                  npm                             
+@ai-sdk/mistral                                                                      4.0.95                                                   npm                             
+@ai-sdk/openai                                                                       4.0.130                                                  npm                             
+@ai-sdk/openai-compatible                                                            3.0.100                                                  npm                             
 @ai-sdk/provider                                                                     2.0.5                                                    npm                             
 @ai-sdk/provider                                                                     3.0.19                                                   npm                             
 @ai-sdk/provider                                                                     4.0.40                                                   npm                             
@@ -226,7 +226,7 @@ NAME                                                                            
 @openclaw/x                                                                          2026.12.2                                                npm                             
 @openclaw/xai-plugin                                                                 2026.12.2                                                npm                             
 @opencode-ai/sdk                                                                     1.19.6                                                   npm                             
-@opencode/cli                                                                        2.4.4                                                    npm                             
+@opencode/cli                                                                        2.4.5                                                    npm                             
 @openrouter/ai-sdk-provider                                                          3.1.0                                                    npm                             
 @opentelemetry/api                                                                   1.10.0                                                   npm                             
 @opentelemetry/api                                                                   1.9.0                                                    npm                             
@@ -385,7 +385,7 @@ agent-base                                                                      
 agent-base                                                                           7.1.4                                                    npm           (+1 duplicate)    
 agent-base                                                                           9.0.0                                                    npm           (+3 duplicates)   
 aho-corasick                                                                         1.1.4                                                    rust-crate    (+1 duplicate)    
-ai                                                                                   7.1.0                                                    npm                             
+ai                                                                                   7.1.1                                                    npm                             
 ai-prediction-api                                                                    1.0.0                                                    npm                             
 ai-sdk-provider-opencode-sdk                                                         3.0.8                                                    npm                             
 aider-install                                                                        0.2.0                                                    python                          
