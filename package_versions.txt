@@ -457,7 +457,7 @@ atomic-waker                                                                    
 attica                                                                               6.32.0-1                                                 alpm                            
 attr                                                                                 2.6.0-1                                                  alpm                            
 audit                                                                                4.2.1-1                                                  alpm                            
-aurorae                                                                              6.8.3-1                                                  alpm                            
+aurorae                                                                              6.8.4-1                                                  alpm                            
 autocommand                                                                          2.2.2                                                    python        (+1 duplicate)    
 avahi                                                                                1:0.9rc5-2                                               alpm                            
 aws-lc-rs                                                                            1.18.0                                                   rust-crate    (+1 duplicate)    
@@ -504,7 +504,7 @@ boxcar                                                                          
 brace-expansion                                                                      5.0.12                                                   npm           (+1 duplicate)    
 brace-expansion                                                                      5.0.9                                                    npm                             
 brace-expansion                                                                      5.1.2                                                    npm                             
-breeze                                                                               6.8.3-1                                                  alpm                            
+breeze                                                                               6.8.4-1                                                  alpm                            
 breeze-cursors                                                                       6.8.3-1                                                  alpm                            
 breeze-icons                                                                         6.32.0-1                                                 alpm                            
 brotli                                                                               1.2.1-1                                                  alpm                            
@@ -695,7 +695,7 @@ dijkstrajs                                                                      
 dirs                                                                                 6.0.0                                                    rust-crate    (+1 duplicate)    
 dirs-sys                                                                             0.5.0                                                    rust-crate    (+1 duplicate)    
 discount                                                                             3.0.2.0-1                                                alpm                            
-discover                                                                             6.8.3-1                                                  alpm                            
+discover                                                                             6.8.4-1                                                  alpm                            
 diskus                                                                               0.9.0                                                    rust-crate    (+1 duplicate)    
 displaydoc                                                                           0.2.5                                                    rust-crate    (+1 duplicate)    
 distlib                                                                              0.4.4                                                    python                          
@@ -781,7 +781,7 @@ fast-string-width                                                               
 fast-uri                                                                             3.1.5                                                    npm                             
 fast-uri                                                                             3.1.9                                                    npm           (+1 duplicate)    
 fast-uri                                                                             4.2.3                                                    npm                             
-fast-wrap-ansi                                                                       0.2.2                                                    npm                             
+fast-wrap-ansi                                                                       0.2.4                                                    npm                             
 fastest-levenshtein                                                                  1.0.16                                                   npm           (+1 duplicate)    
 fastrand                                                                             2.5.0                                                    rust-crate    (+1 duplicate)    
 fcft                                                                                 3.3.3-1                                                  alpm                            
@@ -926,8 +926,8 @@ github.com/clbanning/mxj                                                        
 github.com/cli/browser                                                               v1.3.0                                                   go-module                       
 github.com/cloudflare/circl                                                          v1.6.3                                                   go-module                       
 github.com/cncf/xds/go                                                               v0.0.0-20260202195803-dba9d589def2                       go-module                       
-github.com/coder/websocket                                                           v1.8.14                                                  go-module     (+1 duplicate)    
-github.com/creachadair/msync                                                         v0.8.1                                                   go-module     (+1 duplicate)    
+github.com/coder/websocket                                                           v1.8.15                                                  go-module     (+1 duplicate)    
+github.com/creachadair/msync                                                         v0.10.1                                                  go-module     (+1 duplicate)    
 github.com/davecgh/go-spew                                                           v1.1.2-0.20180830191138-d8f796af33cc                     go-module                       
 github.com/emicklei/go-restful/v3                                                    v3.13.0                                                  go-module                       
 github.com/envoyproxy/go-control-plane/envoy                                         v1.37.0                                                  go-module                       
@@ -935,10 +935,11 @@ github.com/envoyproxy/protoc-gen-validate                                       
 github.com/evanw/esbuild                                                             v0.0.0-20240922020442-d34e79e2a998                       go-module     (+1 duplicate)    
 github.com/fatih/color                                                               v1.19.0                                                  go-module                       
 github.com/felixge/httpsnoop                                                         v1.1.0                                                   go-module                       
-github.com/fxamacker/cbor/v2                                                         v2.9.0                                                   go-module     (+2 duplicates)   
-github.com/gaissmai/bart                                                             v0.26.1                                                  go-module     (+1 duplicate)    
+github.com/fxamacker/cbor/v2                                                         v2.9.0                                                   go-module                       
+github.com/fxamacker/cbor/v2                                                         v2.9.3                                                   go-module     (+1 duplicate)    
+github.com/gaissmai/bart                                                             v0.29.0                                                  go-module     (+1 duplicate)    
 github.com/go-jose/go-jose/v4                                                        v4.1.4                                                   go-module                       
-github.com/go-json-experiment/json                                                   v0.0.0-20260214004413-d219187c3433                       go-module     (+1 duplicate)    
+github.com/go-json-experiment/json                                                   v0.0.0-20260820222146-c27c302e5fc3                       go-module     (+1 duplicate)    
 github.com/go-logr/logr                                                              v1.4.4                                                   go-module                       
 github.com/go-logr/stdr                                                              v1.2.2                                                   go-module                       
 github.com/go-openapi/jsonpointer                                                    v0.21.0                                                  go-module                       
@@ -991,11 +992,11 @@ github.com/huin/goupnp                                                          
 github.com/imdario/mergo                                                             v0.3.13                                                  go-module                       
 github.com/jmespath/go-jmespath                                                      v0.4.0                                                   go-module                       
 github.com/josharian/intern                                                          v1.0.0                                                   go-module                       
-github.com/jsimonetti/rtnetlink                                                      v1.4.1                                                   go-module     (+1 duplicate)    
+github.com/jsimonetti/rtnetlink                                                      v1.4.2                                                   go-module     (+1 duplicate)    
 github.com/json-iterator/go                                                          v1.1.12                                                  go-module                       
 github.com/kardianos/osext                                                           v0.0.0-20190222173326-2bc1f35cddc0                       go-module                       
-github.com/klauspost/compress                                                        v1.19.1                                                  go-module     (+1 duplicate)    
 github.com/klauspost/compress                                                        v1.19.2                                                  go-module                       
+github.com/klauspost/compress                                                        v1.20.2                                                  go-module     (+1 duplicate)    
 github.com/kylelemons/godebug                                                        v1.1.0                                                   go-module                       
 github.com/landlock-lsm/go-landlock                                                  v0.10.0                                                  go-module                       
 github.com/lib/pq                                                                    v1.12.3                                                  go-module                       
@@ -1004,8 +1005,8 @@ github.com/mailru/easyjson                                                      
 github.com/mattn/go-colorable                                                        v0.1.15                                                  go-module                       
 github.com/mattn/go-isatty                                                           v0.0.24                                                  go-module                       
 github.com/mattn/go-shellwords                                                       v1.0.14                                                  go-module                       
-github.com/mdlayher/netlink                                                          v1.7.3-0.20250113171957-fbb4dce95f42                     go-module     (+1 duplicate)    
-github.com/mdlayher/socket                                                           v0.5.0                                                   go-module     (+1 duplicate)    
+github.com/mdlayher/netlink                                                          v1.11.2                                                  go-module     (+1 duplicate)    
+github.com/mdlayher/socket                                                           v0.7.0                                                   go-module     (+1 duplicate)    
 github.com/mitchellh/cli                                                             v1.1.5                                                   go-module                       
 github.com/mitchellh/colorstring                                                     v0.0.0-20190213212951-d06e56a500db                       go-module                       
 github.com/mitchellh/copystructure                                                   v1.2.0                                                   go-module                       
@@ -1028,7 +1029,7 @@ github.com/opentofu/opentofu                                                    
 github.com/opentofu/registry-address/v2                                              v2.0.0-20260307135325-45f3562374e4                       go-module                       
 github.com/opentofu/svchost                                                          v0.0.0-20260410171206-1a42986aa3f4                       go-module                       
 github.com/opentracing/opentracing-go                                                v1.2.1-0.20220228012449-10b1cf09e00b                     go-module                       
-github.com/pires/go-proxyproto                                                       v0.8.1                                                   go-module     (+1 duplicate)    
+github.com/pires/go-proxyproto                                                       v0.15.0                                                  go-module     (+1 duplicate)    
 github.com/pkg/browser                                                               v0.0.0-20240102092130-5ac0b6a4141c                       go-module                       
 github.com/pkg/errors                                                                v0.9.1                                                   go-module                       
 github.com/posener/complete                                                          v1.2.3                                                   go-module                       
@@ -1039,16 +1040,16 @@ github.com/prometheus/otlptranslator                                            
 github.com/prometheus/procfs                                                         v0.21.1                                                  go-module                       
 github.com/rogpeppe/go-internal                                                      v1.14.1                                                  go-module                       
 github.com/ryanuber/go-glob                                                          v1.0.0                                                   go-module                       
-github.com/safchain/ethtool                                                          v0.3.0                                                   go-module     (+1 duplicate)    
+github.com/safchain/ethtool                                                          v0.7.0                                                   go-module     (+1 duplicate)    
 github.com/shopspring/decimal                                                        v1.3.1                                                   go-module                       
 github.com/spf13/afero                                                               v1.15.0                                                  go-module                       
 github.com/spf13/cast                                                                v1.5.0                                                   go-module                       
 github.com/spf13/pflag                                                               v1.0.9                                                   go-module                       
 github.com/spiffe/go-spiffe/v2                                                       v2.7.0                                                   go-module                       
-github.com/tailscale/hujson                                                          v0.0.0-20260302212456-ecc657c15afd                       go-module     (+1 duplicate)    
+github.com/tailscale/hujson                                                          v0.0.0-20260727124030-b80ff77dac4f                       go-module     (+1 duplicate)    
 github.com/tailscale/peercred                                                        v0.0.0-20250107143737-35a0c7bd7edc                       go-module     (+1 duplicate)    
-github.com/tailscale/web-client-prebuilt                                             v0.0.0-20250124233751-d4cd19a26976                       go-module     (+1 duplicate)    
-github.com/tailscale/wireguard-go                                                    v0.0.0-20260715223240-2e01ba5b00f0                       go-module     (+1 duplicate)    
+github.com/tailscale/web-client-prebuilt                                             v0.0.0-20260917222731-e0ed2d0d0fea                       go-module     (+1 duplicate)    
+github.com/tailscale/wireguard-go                                                    v0.0.0-20261121000637-a8c4fbf26d6c                       go-module     (+1 duplicate)    
 github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/common                      v1.1.41                                                  go-module                       
 github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/sts                         v1.1.11                                                  go-module                       
 github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/tag                         v1.1.0                                                   go-module                       
@@ -1107,26 +1108,31 @@ go.opentelemetry.io/proto/otlp                                                  
 go.yaml.in/yaml/v2                                                                   v2.4.4                                                   go-module                       
 go.yaml.in/yaml/v3                                                                   v3.0.4                                                   go-module                       
 go4.org/mem                                                                          v0.0.0-20240501181205-ae6ca9944745                       go-module     (+1 duplicate)    
-go4.org/netipx                                                                       v0.0.0-20231129151722-fdeea329fbba                       go-module     (+1 duplicate)    
+go4.org/netipx                                                                       v0.0.0-20260823151212-3075585bcbeb                       go-module     (+1 duplicate)    
 gobject-introspection-runtime                                                        1.86.0-2                                                 alpm                            
 goblin                                                                               0.10.7                                                   rust-crate    (+1 duplicate)    
-golang.org/x/crypto                                                                  v0.54.0                                                  go-module     (+1 duplicate)    
 golang.org/x/crypto                                                                  v0.56.0                                                  go-module                       
+golang.org/x/crypto                                                                  v0.59.0                                                  go-module     (+1 duplicate)    
 golang.org/x/exp                                                                     v0.0.0-20260218203240-3dfff04db8fa                       go-module                       
-golang.org/x/exp                                                                     v0.0.0-20260410095643-746e56fc9e2f                       go-module     (+1 duplicate)    
+golang.org/x/exp                                                                     v0.0.0-20260908205506-85c1c2202aba                       go-module     (+1 duplicate)    
 golang.org/x/mod                                                                     v0.39.0                                                  go-module                       
-golang.org/x/net                                                                     v0.56.0                                                  go-module     (+1 duplicate)    
 golang.org/x/net                                                                     v0.57.0                                                  go-module                       
-golang.org/x/oauth2                                                                  v0.36.0                                                  go-module     (+2 duplicates)   
-golang.org/x/sync                                                                    v0.22.0                                                  go-module     (+2 duplicates)   
+golang.org/x/net                                                                     v0.62.0                                                  go-module     (+1 duplicate)    
+golang.org/x/oauth2                                                                  v0.36.0                                                  go-module                       
+golang.org/x/oauth2                                                                  v0.37.0                                                  go-module     (+1 duplicate)    
+golang.org/x/sync                                                                    v0.22.0                                                  go-module                       
+golang.org/x/sync                                                                    v0.25.0                                                  go-module     (+1 duplicate)    
 golang.org/x/sys                                                                     v0.0.0-20220715151400-c0bba94af5f8                       go-module     (+1 duplicate)    
 golang.org/x/sys                                                                     v0.42.0                                                  go-module                       
-golang.org/x/sys                                                                     v0.47.0                                                  go-module     (+3 duplicates)   
+golang.org/x/sys                                                                     v0.47.0                                                  go-module     (+1 duplicate)    
+golang.org/x/sys                                                                     v0.50.0                                                  go-module     (+1 duplicate)    
 golang.org/x/term                                                                    v0.41.0                                                  go-module                       
-golang.org/x/term                                                                    v0.45.0                                                  go-module     (+2 duplicates)   
-golang.org/x/text                                                                    v0.40.0                                                  go-module     (+1 duplicate)    
+golang.org/x/term                                                                    v0.45.0                                                  go-module                       
+golang.org/x/term                                                                    v0.48.0                                                  go-module     (+1 duplicate)    
 golang.org/x/text                                                                    v0.41.0                                                  go-module                       
-golang.org/x/time                                                                    v0.15.0                                                  go-module     (+2 duplicates)   
+golang.org/x/text                                                                    v0.44.0                                                  go-module     (+1 duplicate)    
+golang.org/x/time                                                                    v0.15.0                                                  go-module                       
+golang.org/x/time                                                                    v0.16.0                                                  go-module     (+1 duplicate)    
 google-auth-library                                                                  10.9.1                                                   npm           (+1 duplicate)    
 google-auth-library                                                                  11.3.4                                                   npm                             
 google-logging-utils                                                                 1.1.3                                                    npm           (+1 duplicate)    
@@ -1170,7 +1176,7 @@ gui-arm64                                                                       
 gulp                                                                                 10.0.0                                                   npm                             
 gumbo-parser                                                                         0.14.1-1                                                 alpm                            
 gvfs                                                                                 1.62.0-3                                                 alpm                            
-gvisor.dev/gvisor                                                                    v0.0.0-20260224225140-573d5e7127a8                       go-module     (+1 duplicate)    
+gvisor.dev/gvisor                                                                    v0.0.0-20261117040555-0303b2605d5e                       go-module     (+1 duplicate)    
 gzip                                                                                 1.15-1                                                   alpm                            
 h11                                                                                  0.16.0                                                   python                          
 h2                                                                                   0.4.20                                                   rust-crate    (+1 duplicate)    
@@ -1314,7 +1320,7 @@ jiti                                                                            
 jks-js                                                                               1.1.7                                                    npm                             
 jobserver                                                                            0.1.35                                                   rust-crate    (+1 duplicate)    
 jose                                                                                 6.1.3                                                    npm                             
-jose                                                                                 6.2.19                                                   npm           (+1 duplicate)    
+jose                                                                                 6.3.0                                                    npm           (+1 duplicate)    
 jpegxl                                                                               UNKNOWN                                                  java-archive                    
 jq                                                                                   1.8.2-1                                                  alpm                            
 js                                                                                   1.0.0                                                    npm                             
@@ -1354,7 +1360,7 @@ k8s.io/klog/v2                                                                  
 k8s.io/kube-openapi                                                                  v0.0.0-20260317180543-43fb72c5454a                       go-module                       
 k8s.io/utils                                                                         v0.0.0-20260707023825-cf1189d6abe3                       go-module                       
 kaccounts-integration                                                                26.08.3-1                                                alpm                            
-kactivitymanagerd                                                                    6.8.3-1                                                  alpm                            
+kactivitymanagerd                                                                    6.8.4-1                                                  alpm                            
 karchive                                                                             6.32.0-1                                                 alpm                            
 kate                                                                                 26.08.3-1                                                alpm                            
 kauth                                                                                6.32.0-1                                                 alpm                            
@@ -1369,9 +1375,9 @@ kconfigwidgets                                                                  
 kcoreaddons                                                                          6.32.0-1                                                 alpm                            
 kcrash                                                                               6.32.0-1                                                 alpm                            
 kdbusaddons                                                                          6.32.0-1                                                 alpm                            
-kde-cli-tools                                                                        6.8.3-1                                                  alpm                            
+kde-cli-tools                                                                        6.8.4-1                                                  alpm                            
 kdeclarative                                                                         6.32.0-1                                                 alpm                            
-kdecoration                                                                          6.8.3-1                                                  alpm                            
+kdecoration                                                                          6.8.4-1                                                  alpm                            
 kded                                                                                 6.32.0-1                                                 alpm                            
 kdesu                                                                                6.32.0-1                                                 alpm                            
 kdialog                                                                              26.08.3-1                                                alpm                            
@@ -1384,7 +1390,7 @@ kernel.org/pub/linux/libs/security/libcap/psx                                   
 keyutils                                                                             1.6.3-4                                                  alpm                            
 kfilemetadata                                                                        6.32.0-1                                                 alpm                            
 kglobalaccel                                                                         6.32.0-1                                                 alpm                            
-kglobalacceld                                                                        6.8.3-1                                                  alpm                            
+kglobalacceld                                                                        6.8.4-1                                                  alpm                            
 kguiaddons                                                                           6.32.0-1                                                 alpm                            
 kholidays                                                                            1:6.32.0-1                                               alpm                            
 ki18n                                                                                6.32.0-1                                                 alpm                            
@@ -1398,25 +1404,25 @@ kirigami-addons                                                                 
 kitemmodels                                                                          6.32.0-1                                                 alpm                            
 kitemviews                                                                           6.32.0-1                                                 alpm                            
 kjobwidgets                                                                          6.32.0-1                                                 alpm                            
-kmenuedit                                                                            6.8.3-1                                                  alpm                            
+kmenuedit                                                                            6.8.4-1                                                  alpm                            
 kmod                                                                                 34.4-1                                                   alpm                            
 knewstuff                                                                            6.32.0-1                                                 alpm                            
-knighttime                                                                           6.8.3-1                                                  alpm                            
+knighttime                                                                           6.8.4-1                                                  alpm                            
 knotifications                                                                       6.32.0-1                                                 alpm                            
 knotifyconfig                                                                        6.32.0-1                                                 alpm                            
 konsole                                                                              26.08.3-1                                                alpm                            
 kpackage                                                                             6.32.0-1                                                 alpm                            
 kparts                                                                               6.32.0-1                                                 alpm                            
-kpipewire                                                                            6.8.3-1                                                  alpm                            
+kpipewire                                                                            6.8.4-1                                                  alpm                            
 kpty                                                                                 6.32.0-1                                                 alpm                            
 kquickcharts                                                                         6.32.0-1                                                 alpm                            
 krb5                                                                                 1.22.2-2                                                 alpm                            
 krunner                                                                              6.32.0-1                                                 alpm                            
-kscreenlocker                                                                        6.8.3-1                                                  alpm                            
+kscreenlocker                                                                        6.8.4-1                                                  alpm                            
 kservice                                                                             6.32.0-1                                                 alpm                            
 kstatusnotifieritem                                                                  6.32.0-1                                                 alpm                            
 ksvg                                                                                 6.32.0-1                                                 alpm                            
-ksystemstats                                                                         6.8.3-1                                                  alpm                            
+ksystemstats                                                                         6.8.4-1                                                  alpm                            
 ktexteditor                                                                          6.32.0-1                                                 alpm                            
 ktextwidgets                                                                         6.32.0-1                                                 alpm                            
 kuler                                                                                2.0.0                                                    npm                             
@@ -1424,16 +1430,16 @@ kunitconversion                                                                 
 kuserfeedback                                                                        6.32.0-1                                                 alpm                            
 kvantum                                                                              1.1.9-1                                                  alpm                            
 kwallet                                                                              6.32.0-1                                                 alpm                            
-kwayland                                                                             6.8.3-1                                                  alpm                            
+kwayland                                                                             6.8.4-1                                                  alpm                            
 kwidgetsaddons                                                                       6.32.0-1                                                 alpm                            
-kwin                                                                                 6.8.3-3                                                  alpm                            
+kwin                                                                                 6.8.4-1                                                  alpm                            
 kwindowsystem                                                                        6.32.0-1                                                 alpm                            
 kxmlgui                                                                              6.32.0-1                                                 alpm                            
 kysely                                                                               0.29.7                                                   npm                             
 l-smash                                                                              2.14.5-4                                                 alpm                            
 lame                                                                                 4.0-1                                                    alpm                            
 latex                                                                                10.0.0                                                   npm                             
-layer-shell-qt                                                                       6.8.3-2                                                  alpm                            
+layer-shell-qt                                                                       6.8.4-1                                                  alpm                            
 lazy_static                                                                          1.5.0                                                    rust-crate    (+1 duplicate)    
 lcms2                                                                                2.20-1                                                   alpm                            
 ldb                                                                                  2:4.25.1-1                                               alpm                            
@@ -1442,7 +1448,7 @@ less                                                                            
 less                                                                                 1:710-1                                                  alpm                            
 libaccounts-glib                                                                     1.27-3                                                   alpm                            
 libaccounts-qt                                                                       1.17-2                                                   alpm                            
-libaec                                                                               1.1.7-1                                                  alpm                            
+libaec                                                                               1.1.8-1                                                  alpm                            
 libarchive                                                                           3.8.11-2                                                 alpm                            
 libasan                                                                              16.2.1+r23+gd564253eb6c8-1                               alpm                            
 libass                                                                               0.17.5-1                                                 alpm                            
@@ -1525,8 +1531,8 @@ libjpeg-turbo                                                                   
 libjxl                                                                               0.13.0-1                                                 alpm                            
 libkexiv2                                                                            26.08.3-1                                                alpm                            
 libksba                                                                              1.8.1-1                                                  alpm                            
-libkscreen                                                                           6.8.3-1                                                  alpm                            
-libksysguard                                                                         6.8.3-1                                                  alpm                            
+libkscreen                                                                           6.8.4-1                                                  alpm                            
+libksysguard                                                                         6.8.4-1                                                  alpm                            
 libldap                                                                              2.7.2-3                                                  alpm                            
 liblsan                                                                              16.2.1+r23+gd564253eb6c8-1                               alpm                            
 libm                                                                                 0.2.16                                                   rust-crate    (+1 duplicate)    
@@ -1574,7 +1580,7 @@ libpciaccess                                                                    
 libpgm                                                                               5.3.128-4                                                alpm                            
 libpipewire                                                                          1:1.6.12-1                                               alpm                            
 libplacebo                                                                           7.387.0-1                                                alpm                            
-libplasma                                                                            6.8.3-1                                                  alpm                            
+libplasma                                                                            6.8.4-1                                                  alpm                            
 libplist                                                                             2.7.0-3                                                  alpm                            
 libpng                                                                               1.6.59-1                                                 alpm                            
 libppd                                                                               2.1.1-2                                                  alpm                            
@@ -1686,7 +1692,7 @@ llhttp                                                                          
 llvm                                                                                 23.1.5-1                                                 alpm                            
 llvm-libs                                                                            23.1.5-1                                                 alpm                            
 llvm-lit                                                                             23.1.5-1                                                 alpm                            
-lm-studio                                                                            0.4.29+2                                                 npm                             
+lm-studio                                                                            0.4.30+2                                                 npm                             
 lm_sensors                                                                           1:3.6.2-1                                                alpm                            
 lmdb                                                                                 0.9.35-1                                                 alpm                            
 lmstudio                                                                             1.5.0                                                    python                          
@@ -1746,7 +1752,7 @@ mermaid-markdown-features                                                       
 mesa                                                                                 1:26.3.1-3                                               alpm                            
 microsoft-authentication                                                             0.0.1                                                    npm                             
 miette                                                                               7.6.0                                                    rust-crate    (+1 duplicate)    
-milou                                                                                6.8.3-1                                                  alpm                            
+milou                                                                                6.8.4-1                                                  alpm                            
 mime                                                                                 0.3.17                                                   rust-crate    (+1 duplicate)    
 mime-db                                                                              1.52.0                                                   npm                             
 mime-db                                                                              1.54.0                                                   npm           (+4 duplicates)   
@@ -1809,7 +1815,7 @@ node-int64                                                                      
 node-machine-id                                                                      1.1.12                                                   npm                             
 node-pty                                                                             1.2.0-beta.15                                            npm                             
 node-rsa                                                                             1.1.1                                                    npm                             
-nodejs                                                                               26.13.1-2                                                alpm                            
+nodejs                                                                               26.14.0-1                                                alpm                            
 nodejs-nopt                                                                          10.0.1-1                                                 alpm                            
 nom                                                                                  7.1.3                                                    rust-crate    (+1 duplicate)    
 nopt                                                                                 10.0.1                                                   npm           (+1 duplicate)    
@@ -1852,7 +1858,7 @@ object-inspect                                                                  
 object-inspect                                                                       1.14.0                                                   npm           (+1 duplicate)    
 objective-c                                                                          10.0.0                                                   npm                             
 obug                                                                                 3.0.0                                                    npm                             
-ocean-sound-theme                                                                    6.8.3-1                                                  alpm                            
+ocean-sound-theme                                                                    6.8.4-1                                                  alpm                            
 ocl-icd                                                                              2.3.5-1                                                  alpm                            
 oid-registry                                                                         0.8.1                                                    rust-crate    (+1 duplicate)    
 ollama-ai-provider-v2                                                                4.1.0                                                    npm                             
@@ -1965,18 +1971,18 @@ pkcs1                                                                           
 pkcs5                                                                                0.7.1                                                    rust-crate    (+1 duplicate)    
 pkcs8                                                                                0.10.2                                                   rust-crate    (+1 duplicate)    
 plain                                                                                0.2.3                                                    rust-crate    (+1 duplicate)    
-plasma-activities                                                                    6.8.3-1                                                  alpm                            
-plasma-activities-stats                                                              6.8.3-1                                                  alpm                            
-plasma-desktop                                                                       6.8.3-1                                                  alpm                            
-plasma-integration                                                                   6.8.3-2                                                  alpm                            
-plasma-workspace                                                                     6.8.3-1                                                  alpm                            
-plasma5support                                                                       6.8.3-2                                                  alpm                            
+plasma-activities                                                                    6.8.4-1                                                  alpm                            
+plasma-activities-stats                                                              6.8.4-1                                                  alpm                            
+plasma-desktop                                                                       6.8.4-1                                                  alpm                            
+plasma-integration                                                                   6.8.4-1                                                  alpm                            
+plasma-workspace                                                                     6.8.4-1                                                  alpm                            
+plasma5support                                                                       6.8.4-1                                                  alpm                            
 platformdirs                                                                         4.14.9                                                   python                          
 platformdirs                                                                         4.2.2                                                    python        (+1 duplicate)    
 playwright-core                                                                      1.64.1                                                   npm                             
 pngjs                                                                                5.0.0                                                    npm                             
 polkit                                                                               128-1                                                    alpm                            
-polkit-kde-agent                                                                     6.8.3-1                                                  alpm                            
+polkit-kde-agent                                                                     6.8.4-1                                                  alpm                            
 polkit-qt6                                                                           0.201.1-1                                                alpm                            
 poppler                                                                              26.11.0-1                                                alpm                            
 poppler-qt6                                                                          26.11.0-1                                                alpm                            
@@ -1989,7 +1995,7 @@ postgres-bytea                                                                  
 postgres-date                                                                        1.0.7                                                    npm                             
 postgres-interval                                                                    1.2.0                                                    npm                             
 potential_utf                                                                        0.1.4                                                    rust-crate    (+1 duplicate)    
-powerdevil                                                                           6.8.3-1                                                  alpm                            
+powerdevil                                                                           6.8.4-1                                                  alpm                            
 powerfmt                                                                             0.2.0                                                    rust-crate    (+1 duplicate)    
 powershell                                                                           10.0.0                                                   npm                             
 ppv-lite86                                                                           0.2.21                                                   rust-crate    (+1 duplicate)    
@@ -2050,7 +2056,7 @@ python-yaml                                                                     
 pyyaml                                                                               6.0.4                                                    python                          
 qca-qt6                                                                              2.3.12-3                                                 alpm                            
 qcoro                                                                                0.13.0-2                                                 alpm                            
-qqc2-breeze-style                                                                    6.8.3-1                                                  alpm                            
+qqc2-breeze-style                                                                    6.8.4-1                                                  alpm                            
 qqc2-desktop-style                                                                   6.32.0-1                                                 alpm                            
 qrcode                                                                               1.5.4                                                    npm                             
 qrcode-terminal                                                                      0.12.0                                                   npm           (+1 duplicate)    
@@ -2281,7 +2287,7 @@ stdlib                                                                          
 stdlib                                                                               go1.25.7                                                 go-module                       
 stdlib                                                                               go1.26.1                                                 go-module                       
 stdlib                                                                               go1.26.1-X:nodwarf5                                      go-module                       
-stdlib                                                                               go1.26.11                                                go-module     (+1 duplicate)    
+stdlib                                                                               go1.27.4                                                 go-module     (+1 duplicate)    
 stdlib                                                                               go1.27.4-X:nodwarf5                                      go-module                       
 string-width                                                                         4.2.3                                                    npm           (+2 duplicates)   
 string_decoder                                                                       1.1.1                                                    npm                             
@@ -2305,10 +2311,10 @@ synstructure                                                                    
 syntax-highlighting                                                                  6.32.0-1                                                 alpm                            
 systemd                                                                              262.2-1                                                  alpm                            
 systemd-libs                                                                         262.2-1                                                  alpm                            
-systemsettings                                                                       6.8.3-1                                                  alpm                            
+systemsettings                                                                       6.8.4-1                                                  alpm                            
 tabbable                                                                             5.3.3                                                    npm                             
 taglib                                                                               2.3.2-1                                                  alpm                            
-tailscale.com                                                                        v1.102.5                                                 go-module     (+1 duplicate)    
+tailscale.com                                                                        v1.106.3                                                 go-module     (+1 duplicate)    
 talloc                                                                               2.5.0-2                                                  alpm                            
 tar                                                                                  1.35-5                                                   alpm                            
 tar                                                                                  7.5.22                                                   npm           (+2 duplicates)   
@@ -2419,7 +2425,7 @@ unicode-ident                                                                   
 unicode-width                                                                        0.1.14                                                   rust-crate    (+1 duplicate)    
 unicode-width                                                                        0.2.3                                                    rust-crate    (+1 duplicate)    
 unicorn-magic                                                                        0.3.0                                                    npm                             
-union                                                                                6.8.3-1                                                  alpm                            
+union                                                                                6.8.4-1                                                  alpm                            
 unit-prefix                                                                          0.5.2                                                    rust-crate    (+1 duplicate)    
 unpipe                                                                               1.0.0                                                    npm           (+2 duplicates)   
 unscanny                                                                             0.1.0                                                    rust-crate    (+1 duplicate)    
@@ -2606,7 +2612,7 @@ xcb-util-renderutil                                                             
 xcb-util-wm                                                                          0.4.2-2                                                  alpm                            
 xclip                                                                                0.13-6                                                   alpm                            
 xdg-desktop-portal                                                                   1.22.1-2                                                 alpm                            
-xdg-desktop-portal-kde                                                               6.8.3-1                                                  alpm                            
+xdg-desktop-portal-kde                                                               6.8.4-1                                                  alpm                            
 xdg-user-dirs                                                                        0.20-1                                                   alpm                            
 xdg-utils                                                                            1.2.1-2                                                  alpm                            
 xdotool                                                                              4.20260303.1-1                                           alpm                            
