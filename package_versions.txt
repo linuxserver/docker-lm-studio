@@ -1246,7 +1246,7 @@ icu_properties                                                                  
 icu_properties_data                                                                  2.1.2                                                    rust-crate    (+1 duplicate)    
 icu_provider                                                                         2.1.1                                                    rust-crate    (+1 duplicate)    
 idna                                                                                 1.1.0                                                    rust-crate    (+1 duplicate)    
-idna                                                                                 3.21                                                     python                          
+idna                                                                                 3.22                                                     python                          
 idna_adapter                                                                         1.2.1                                                    rust-crate    (+1 duplicate)    
 ieee754                                                                              1.2.1                                                    npm                             
 ignore                                                                               0.4.33                                                   rust-crate    (+1 duplicate)    
