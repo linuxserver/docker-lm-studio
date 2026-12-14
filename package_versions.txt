@@ -455,7 +455,7 @@ asyncband                                                                       
 asynckit                                                                             0.4.0                                                    npm                             
 at-spi2-core                                                                         2.62.2-1                                                 alpm                            
 atomic-waker                                                                         1.1.2                                                    rust-crate    (+1 duplicate)    
-attica                                                                               6.32.0-1                                                 alpm                            
+attica                                                                               6.33.0-1                                                 alpm                            
 attr                                                                                 2.6.0-1                                                  alpm                            
 audit                                                                                4.2.2-1                                                  alpm                            
 aurorae                                                                              6.8.4-1                                                  alpm                            
@@ -472,7 +472,7 @@ axoupdater                                                                      
 backports-tarfile                                                                    1.2.0                                                    python        (+1 duplicate)    
 balanced-match                                                                       4.0.3                                                    npm                             
 balanced-match                                                                       4.0.4                                                    npm           (+2 duplicates)   
-baloo                                                                                6.32.0-1                                                 alpm                            
+baloo                                                                                6.33.0-1                                                 alpm                            
 baloo-widgets                                                                        26.12.0-1                                                alpm                            
 base64                                                                               0.22.1                                                   rust-crate    (+1 duplicate)    
 base64                                                                               0.23.1                                                   rust-crate    (+1 duplicate)    
@@ -793,7 +793,7 @@ fftw                                                                            
 figures                                                                              6.1.0                                                    npm                             
 file                                                                                 5.48-1                                                   alpm                            
 file-type                                                                            22.3.0                                                   npm                             
-filelock                                                                             4.2.5.dev0+g22f0776dd.d20261211                          python                          
+filelock                                                                             4.2.6                                                    python                          
 filesystem                                                                           2025.10.12-1                                             alpm                            
 filetime                                                                             0.2.29                                                   rust-crate    (+1 duplicate)    
 filippo.io/edwards25519                                                              v1.2.0                                                   go-module     (+1 duplicate)    
@@ -813,7 +813,7 @@ form-data                                                                       
 form_urlencoded                                                                      1.2.2                                                    rust-crate    (+1 duplicate)    
 formdata-polyfill                                                                    4.0.10                                                   npm           (+2 duplicates)   
 forwarded                                                                            0.2.0                                                    npm           (+2 duplicates)   
-frameworkintegration                                                                 6.32.0-1                                                 alpm                            
+frameworkintegration                                                                 6.33.0-1                                                 alpm                            
 freetype2                                                                            2.15.0-1                                                 alpm                            
 fresh                                                                                2.0.0                                                    npm           (+3 duplicates)   
 fribidi                                                                              1.0.18-1                                                 alpm                            
@@ -1201,7 +1201,7 @@ hmac                                                                            
 hmac                                                                                 0.13.0                                                   rust-crate    (+1 duplicate)    
 homedir                                                                              0.3.6                                                    rust-crate    (+1 duplicate)    
 hono                                                                                 4.12.34                                                  npm                             
-hono                                                                                 4.13.24                                                  npm           (+1 duplicate)    
+hono                                                                                 4.13.26                                                  npm           (+1 duplicate)    
 hosted-git-info                                                                      10.1.1                                                   npm           (+2 duplicates)   
 html                                                                                 10.0.0                                                   npm                             
 html-escaper                                                                         3.0.3                                                    npm                             
@@ -1362,80 +1362,80 @@ k8s.io/kube-openapi                                                             
 k8s.io/utils                                                                         v0.0.0-20260707023825-cf1189d6abe3                       go-module                       
 kaccounts-integration                                                                26.12.0-1                                                alpm                            
 kactivitymanagerd                                                                    6.8.4-1                                                  alpm                            
-karchive                                                                             6.32.0-1                                                 alpm                            
+karchive                                                                             6.33.0-1                                                 alpm                            
 kate                                                                                 26.12.0-1                                                alpm                            
-kauth                                                                                6.32.0-1                                                 alpm                            
+kauth                                                                                6.33.0-1                                                 alpm                            
 kbd                                                                                  2.10.0-1                                                 alpm                            
-kbookmarks                                                                           6.32.0-1                                                 alpm                            
-kcmutils                                                                             6.32.0-1                                                 alpm                            
-kcodecs                                                                              6.32.0-1                                                 alpm                            
-kcolorscheme                                                                         6.32.0-1                                                 alpm                            
-kcompletion                                                                          6.32.0-1                                                 alpm                            
-kconfig                                                                              6.32.0-1                                                 alpm                            
-kconfigwidgets                                                                       6.32.0-1                                                 alpm                            
-kcoreaddons                                                                          6.32.0-1                                                 alpm                            
-kcrash                                                                               6.32.0-1                                                 alpm                            
-kdbusaddons                                                                          6.32.0-1                                                 alpm                            
+kbookmarks                                                                           6.33.0-1                                                 alpm                            
+kcmutils                                                                             6.33.0-1                                                 alpm                            
+kcodecs                                                                              6.33.0-1                                                 alpm                            
+kcolorscheme                                                                         6.33.0-1                                                 alpm                            
+kcompletion                                                                          6.33.0-1                                                 alpm                            
+kconfig                                                                              6.33.0-1                                                 alpm                            
+kconfigwidgets                                                                       6.33.0-1                                                 alpm                            
+kcoreaddons                                                                          6.33.0-1                                                 alpm                            
+kcrash                                                                               6.33.0-1                                                 alpm                            
+kdbusaddons                                                                          6.33.0-1                                                 alpm                            
 kde-cli-tools                                                                        6.8.4-1                                                  alpm                            
-kdeclarative                                                                         6.32.0-1                                                 alpm                            
+kdeclarative                                                                         6.33.0-1                                                 alpm                            
 kdecoration                                                                          6.8.4-1                                                  alpm                            
-kded                                                                                 6.32.0-1                                                 alpm                            
-kdesu                                                                                6.32.0-1                                                 alpm                            
+kded                                                                                 6.33.0-1                                                 alpm                            
+kdesu                                                                                6.33.0-1                                                 alpm                            
 kdialog                                                                              26.12.0-1                                                alpm                            
-kdnssd                                                                               6.32.0-1                                                 alpm                            
+kdnssd                                                                               6.33.0-1                                                 alpm                            
 kdsoap                                                                               2.3.0-1                                                  alpm                            
 kdsoap-ws-discovery-client                                                           0.4.0-3                                                  alpm                            
 kernel.org/pub/linux/libs/security/libcap/cap                                        v1.2.78                                                  go-module                       
 kernel.org/pub/linux/libs/security/libcap/psx                                        v1.2.77                                                  go-module                       
 kernel.org/pub/linux/libs/security/libcap/psx                                        v1.2.78                                                  go-module                       
 keyutils                                                                             1.6.3-4                                                  alpm                            
-kfilemetadata                                                                        6.32.0-1                                                 alpm                            
-kglobalaccel                                                                         6.32.0-1                                                 alpm                            
+kfilemetadata                                                                        6.33.0-1                                                 alpm                            
+kglobalaccel                                                                         6.33.0-1                                                 alpm                            
 kglobalacceld                                                                        6.8.4-1                                                  alpm                            
-kguiaddons                                                                           6.32.0-1                                                 alpm                            
-kholidays                                                                            1:6.32.0-1                                               alpm                            
-ki18n                                                                                6.32.0-1                                                 alpm                            
-kiconthemes                                                                          6.32.0-1                                                 alpm                            
-kidletime                                                                            6.32.0-1                                                 alpm                            
-kio                                                                                  6.32.0-1                                                 alpm                            
+kguiaddons                                                                           6.33.0-1                                                 alpm                            
+kholidays                                                                            1:6.33.0-1                                               alpm                            
+ki18n                                                                                6.33.0-1                                                 alpm                            
+kiconthemes                                                                          6.33.0-1                                                 alpm                            
+kidletime                                                                            6.33.0-1                                                 alpm                            
+kio                                                                                  6.33.0-1                                                 alpm                            
 kio-extras                                                                           26.12.0-1                                                alpm                            
 kio-fuse                                                                             5.1.1-2                                                  alpm                            
-kirigami                                                                             6.32.0-1                                                 alpm                            
+kirigami                                                                             6.33.0-1                                                 alpm                            
 kirigami-addons                                                                      1.16.2-1                                                 alpm                            
-kitemmodels                                                                          6.32.0-1                                                 alpm                            
-kitemviews                                                                           6.32.0-1                                                 alpm                            
-kjobwidgets                                                                          6.32.0-1                                                 alpm                            
+kitemmodels                                                                          6.33.0-1                                                 alpm                            
+kitemviews                                                                           6.33.0-1                                                 alpm                            
+kjobwidgets                                                                          6.33.0-1                                                 alpm                            
 kmenuedit                                                                            6.8.4-1                                                  alpm                            
 kmod                                                                                 34.4-1                                                   alpm                            
-knewstuff                                                                            6.32.0-1                                                 alpm                            
+knewstuff                                                                            6.33.0-1                                                 alpm                            
 knighttime                                                                           6.8.4-1                                                  alpm                            
-knotifications                                                                       6.32.0-1                                                 alpm                            
-knotifyconfig                                                                        6.32.0-1                                                 alpm                            
+knotifications                                                                       6.33.0-1                                                 alpm                            
+knotifyconfig                                                                        6.33.0-1                                                 alpm                            
 konsole                                                                              26.12.0-1                                                alpm                            
-kpackage                                                                             6.32.0-1                                                 alpm                            
-kparts                                                                               6.32.0-1                                                 alpm                            
+kpackage                                                                             6.33.0-1                                                 alpm                            
+kparts                                                                               6.33.0-1                                                 alpm                            
 kpipewire                                                                            6.8.4-1                                                  alpm                            
-kpty                                                                                 6.32.0-1                                                 alpm                            
-kquickcharts                                                                         6.32.0-1                                                 alpm                            
+kpty                                                                                 6.33.0-1                                                 alpm                            
+kquickcharts                                                                         6.33.0-1                                                 alpm                            
 krb5                                                                                 1.22.2-2                                                 alpm                            
-krunner                                                                              6.32.0-1                                                 alpm                            
+krunner                                                                              6.33.0-1                                                 alpm                            
 kscreenlocker                                                                        6.8.4-1                                                  alpm                            
-kservice                                                                             6.32.0-1                                                 alpm                            
-kstatusnotifieritem                                                                  6.32.0-1                                                 alpm                            
-ksvg                                                                                 6.32.0-1                                                 alpm                            
+kservice                                                                             6.33.0-1                                                 alpm                            
+kstatusnotifieritem                                                                  6.33.0-1                                                 alpm                            
+ksvg                                                                                 6.33.0-1                                                 alpm                            
 ksystemstats                                                                         6.8.4-1                                                  alpm                            
-ktexteditor                                                                          6.32.0-1                                                 alpm                            
-ktextwidgets                                                                         6.32.0-1                                                 alpm                            
+ktexteditor                                                                          6.33.0-1                                                 alpm                            
+ktextwidgets                                                                         6.33.0-1                                                 alpm                            
 kuler                                                                                2.0.0                                                    npm                             
-kunitconversion                                                                      6.32.0-1                                                 alpm                            
-kuserfeedback                                                                        6.32.0-1                                                 alpm                            
+kunitconversion                                                                      6.33.0-1                                                 alpm                            
+kuserfeedback                                                                        6.33.0-1                                                 alpm                            
 kvantum                                                                              1.1.9-1                                                  alpm                            
-kwallet                                                                              6.32.0-1                                                 alpm                            
+kwallet                                                                              6.33.0-1                                                 alpm                            
 kwayland                                                                             6.8.4-1                                                  alpm                            
-kwidgetsaddons                                                                       6.32.0-1                                                 alpm                            
+kwidgetsaddons                                                                       6.33.0-1                                                 alpm                            
 kwin                                                                                 6.8.4-1                                                  alpm                            
-kwindowsystem                                                                        6.32.0-1                                                 alpm                            
-kxmlgui                                                                              6.32.0-1                                                 alpm                            
+kwindowsystem                                                                        6.33.0-1                                                 alpm                            
+kxmlgui                                                                              6.33.0-1                                                 alpm                            
 kysely                                                                               0.29.9                                                   npm                             
 l-smash                                                                              2.14.5-4                                                 alpm                            
 lame                                                                                 4.0-1                                                    alpm                            
@@ -1595,7 +1595,7 @@ libqrtr-glib                                                                    
 libquadmath                                                                          16.2.1+r23+gd564253eb6c8-1                               alpm                            
 libraw                                                                               0.22.3-1                                                 alpm                            
 libraw1394                                                                           2.1.2-4                                                  alpm                            
-librist                                                                              0.2.20-1                                                 alpm                            
+librist                                                                              0.2.21-1                                                 alpm                            
 librsvg                                                                              2:2.63.4-1                                               alpm                            
 libsamplerate                                                                        0.2.2-3                                                  alpm                            
 libsasl                                                                              2.1.28-6                                                 alpm                            
@@ -1807,7 +1807,7 @@ node-domexception                                                               
 node-edge-tts                                                                        1.2.12                                                   npm                             
 node-fetch                                                                           2.7.0                                                    npm                             
 node-fetch                                                                           3.3.2                                                    npm           (+2 duplicates)   
-node-forge                                                                           1.4.4                                                    npm                             
+node-forge                                                                           1.4.5                                                    npm                             
 node-gyp                                                                             13.0.0                                                   npm                             
 node-gyp                                                                             13.2.0                                                   npm                             
 node-gyp                                                                             13.2.0-1                                                 alpm                            
@@ -1979,8 +1979,8 @@ playwright-core                                                                 
 polkit                                                                               128-1                                                    alpm                            
 polkit-kde-agent                                                                     6.8.4-1                                                  alpm                            
 polkit-qt6                                                                           0.201.1-1                                                alpm                            
-poppler                                                                              26.11.0-1                                                alpm                            
-poppler-qt6                                                                          26.11.0-1                                                alpm                            
+poppler                                                                              26.12.0-1                                                alpm                            
+poppler-qt6                                                                          26.12.0-1                                                alpm                            
 popt                                                                                 1.19-2                                                   alpm                            
 portable-atomic                                                                      1.13.1                                                   rust-crate    (+1 duplicate)    
 portaudio                                                                            1:19.7.0-4                                               alpm                            
@@ -1999,7 +1999,7 @@ predicates-core                                                                 
 predicates-tree                                                                      1.0.13                                                   rust-crate    (+1 duplicate)    
 pretty-ms                                                                            9.3.1                                                    npm                             
 priority-queue                                                                       2.7.0                                                    rust-crate    (+1 duplicate)    
-prison                                                                               6.32.0-1                                                 alpm                            
+prison                                                                               6.33.0-1                                                 alpm                            
 proc-log                                                                             7.0.0                                                    npm           (+2 duplicates)   
 proc-macro-crate                                                                     3.5.0                                                    rust-crate    (+1 duplicate)    
 proc-macro-error2                                                                    2.0.1                                                    rust-crate    (+1 duplicate)    
@@ -2023,7 +2023,7 @@ psmisc                                                                          
 ptr_meta                                                                             0.3.1                                                    rust-crate    (+1 duplicate)    
 pug                                                                                  10.0.0                                                   npm                             
 punycode.js                                                                          2.3.1                                                    npm                             
-purpose                                                                              6.32.0-1                                                 alpm                            
+purpose                                                                              6.33.0-1                                                 alpm                            
 pxfm                                                                                 0.1.28                                                   rust-crate    (+1 duplicate)    
 pycparser                                                                            3.12                                                     python                          
 pydantic                                                                             2.12.3                                                   python        (+2 duplicates)   
@@ -2034,16 +2034,16 @@ python                                                                          
 python                                                                               3.14.10-1                                                alpm                            
 python-cffi                                                                          2.1.1-1                                                  alpm                            
 python-cryptography                                                                  51.0.1-1                                                 alpm                            
-python-discovery                                                                     1.9.11                                                   python                          
+python-discovery                                                                     1.9.12                                                   python                          
 python-distlib                                                                       0.4.5-1                                                  alpm                            
-python-filelock                                                                      4.2.4-1                                                  alpm                            
+python-filelock                                                                      4.2.6-1                                                  alpm                            
 python-gobject                                                                       3.58.1-1                                                 alpm                            
 python-jinja                                                                         1:3.1.6-3                                                alpm                            
 python-markupsafe                                                                    3.0.4-1                                                  alpm                            
 python-packaging                                                                     26.4-1                                                   alpm                            
 python-platformdirs                                                                  4.14.10-1                                                alpm                            
 python-pycparser                                                                     3.12-1                                                   alpm                            
-python-python-discovery                                                              1.9.11-1                                                 alpm                            
+python-python-discovery                                                              1.9.12-1                                                 alpm                            
 python-resolvelib                                                                    1.2.1-2                                                  alpm                            
 python-typing_extensions                                                             4.16.0-1                                                 alpm                            
 python-virtualenv                                                                    21.14.7-1                                                alpm                            
@@ -2052,7 +2052,7 @@ pyyaml                                                                          
 qca-qt6                                                                              2.3.12-3                                                 alpm                            
 qcoro                                                                                0.13.0-2                                                 alpm                            
 qqc2-breeze-style                                                                    6.8.4-1                                                  alpm                            
-qqc2-desktop-style                                                                   6.32.0-1                                                 alpm                            
+qqc2-desktop-style                                                                   6.33.0-1                                                 alpm                            
 qrcode-terminal                                                                      0.12.0                                                   npm           (+1 duplicate)    
 qrencode                                                                             4.1.1-4                                                  alpm                            
 qs                                                                                   6.15.2                                                   npm                             
@@ -2168,7 +2168,7 @@ scopeguard                                                                      
 scroll                                                                               0.13.0                                                   rust-crate    (+1 duplicate)    
 scrypt                                                                               0.11.0                                                   rust-crate    (+1 duplicate)    
 scss                                                                                 10.0.0                                                   npm                             
-sdl2-compat                                                                          2.32.74-1                                                alpm                            
+sdl2-compat                                                                          2.32.76-1                                                alpm                            
 sdl3                                                                                 3.4.22-1                                                 alpm                            
 seahash                                                                              4.1.0                                                    rust-crate    (+1 duplicate)    
 search-result                                                                        10.0.0                                                   npm                             
@@ -2250,8 +2250,8 @@ sndio                                                                           
 socket2                                                                              0.6.3                                                    rust-crate    (+1 duplicate)    
 socks                                                                                2.8.9                                                    npm           (+1 duplicate)    
 socks-proxy-agent                                                                    10.1.0                                                   npm           (+1 duplicate)    
-solid                                                                                6.32.0-1                                                 alpm                            
-sonnet                                                                               6.32.0-1                                                 alpm                            
+solid                                                                                6.33.0-1                                                 alpm                            
+sonnet                                                                               6.33.0-1                                                 alpm                            
 sound-theme-freedesktop                                                              0.8-6                                                    alpm                            
 source-map                                                                           0.6.1                                                    npm                             
 source-map-support                                                                   0.5.21                                                   npm                             
@@ -2291,7 +2291,7 @@ strip-ansi                                                                      
 strip-ansi-escapes                                                                   0.2.1                                                    rust-crate    (+1 duplicate)    
 strip-final-newline                                                                  4.0.0                                                    npm                             
 strsim                                                                               0.11.1                                                   rust-crate    (+1 duplicate)    
-strtok3                                                                              10.8.0                                                   npm                             
+strtok3                                                                              10.9.0                                                   npm                             
 subtle                                                                               2.6.1                                                    rust-crate    (+1 duplicate)    
 sudo                                                                                 1.9.17.p2-7                                              alpm                            
 supports-color                                                                       10.2.2                                                   npm           (+1 duplicate)    
@@ -2301,9 +2301,9 @@ swift                                                                           
 syn                                                                                  2.0.118                                                  rust-crate    (+1 duplicate)    
 syn                                                                                  3.0.9                                                    rust-crate    (+1 duplicate)    
 sync_wrapper                                                                         1.0.2                                                    rust-crate    (+1 duplicate)    
-syndication                                                                          6.32.0-1                                                 alpm                            
+syndication                                                                          6.33.0-1                                                 alpm                            
 synstructure                                                                         0.13.2                                                   rust-crate    (+1 duplicate)    
-syntax-highlighting                                                                  6.32.0-1                                                 alpm                            
+syntax-highlighting                                                                  6.33.0-1                                                 alpm                            
 systemd                                                                              262.2-1                                                  alpm                            
 systemd-libs                                                                         262.2-1                                                  alpm                            
 systemsettings                                                                       6.8.4-1                                                  alpm                            
@@ -2435,94 +2435,94 @@ util-deprecate                                                                  
 util-linux                                                                           2.42.4-1                                                 alpm                            
 util-linux-libs                                                                      2.42.4-1                                                 alpm                            
 uuid                                                                                 1.29.0                                                   rust-crate    (+1 duplicate)    
-uv                                                                                   0.13.14                                                  python                          
-uv                                                                                   0.13.14                                                  rust-crate    (+1 duplicate)    
-uv-audit                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-audit-operations                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-auth                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-bin-install                                                                       0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-build-backend                                                                     0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-build-commands                                                                    0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-build-frontend                                                                    0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-cache                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-cache-info                                                                        0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-cache-key                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-cli                                                                               0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-client                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-command-support                                                                   0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-configuration                                                                     0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-console                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-dirs                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-dispatch                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-distribution                                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-distribution-filename                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-distribution-types                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-environment-operations                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-errors                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-extract                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-fastid                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-flags                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-fs                                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-git                                                                               0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-git-types                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-globfilter                                                                        0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-install-operations                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-install-wheel                                                                     0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-installer                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-keyring                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-lock                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-lock-operations                                                                   0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-logging                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-macros                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-metadata                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-netrc                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-normalize                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-once-map                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-options-metadata                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-pep440                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-pep508                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-performance-memory-allocator                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-pip-commands                                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-platform                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-platform-tags                                                                     0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-preview                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-project-commands                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-project-edit                                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-publish                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-publish-commands                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-pypi-types                                                                        0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-python-commands                                                                   0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-python-discovery                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-python-interpreter                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-python-managed                                                                    0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-python-types                                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-redacted                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-requirements                                                                      0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-requirements-txt                                                                  0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-resolve-operations                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-resolver                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-resolver-types                                                                    0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-scripts                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-settings                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-shell                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-sigstore                                                                          0.0.104                                                  rust-crate    (+1 duplicate)    
-uv-small-str                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-state                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-static                                                                            0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-test                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-threads                                                                           0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-toml                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-tool                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-tool-commands                                                                     0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-torch                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-trampoline-builder                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-types                                                                             0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-unix                                                                              0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-version                                                                           0.13.14                                                  rust-crate    (+1 duplicate)    
-uv-virtualenv                                                                        0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-warnings                                                                          0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-workspace                                                                         0.0.106                                                  rust-crate    (+1 duplicate)    
-uv-workspace-commands                                                                0.0.106                                                  rust-crate    (+1 duplicate)    
+uv                                                                                   0.13.15                                                  python                          
+uv                                                                                   0.13.15                                                  rust-crate    (+1 duplicate)    
+uv-audit                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-audit-operations                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-auth                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-bin-install                                                                       0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-build-backend                                                                     0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-build-commands                                                                    0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-build-frontend                                                                    0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-cache                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-cache-info                                                                        0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-cache-key                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-cli                                                                               0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-client                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-command-support                                                                   0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-configuration                                                                     0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-console                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-dirs                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-dispatch                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-distribution                                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-distribution-filename                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-distribution-types                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-environment-operations                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-errors                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-extract                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-fastid                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-flags                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-fs                                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-git                                                                               0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-git-types                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-globfilter                                                                        0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-install-operations                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-install-wheel                                                                     0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-installer                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-keyring                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-lock                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-lock-operations                                                                   0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-logging                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-macros                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-metadata                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-netrc                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-normalize                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-once-map                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-options-metadata                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-pep440                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-pep508                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-performance-memory-allocator                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-pip-commands                                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-platform                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-platform-tags                                                                     0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-preview                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-project-commands                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-project-edit                                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-publish                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-publish-commands                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-pypi-types                                                                        0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-python-commands                                                                   0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-python-discovery                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-python-interpreter                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-python-managed                                                                    0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-python-types                                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-redacted                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-requirements                                                                      0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-requirements-txt                                                                  0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-resolve-operations                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-resolver                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-resolver-types                                                                    0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-scripts                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-settings                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-shell                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-sigstore                                                                          0.0.105                                                  rust-crate    (+1 duplicate)    
+uv-small-str                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-state                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-static                                                                            0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-test                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-threads                                                                           0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-toml                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-tool                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-tool-commands                                                                     0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-torch                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-trampoline-builder                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-types                                                                             0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-unix                                                                              0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-version                                                                           0.13.15                                                  rust-crate    (+1 duplicate)    
+uv-virtualenv                                                                        0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-warnings                                                                          0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-workspace                                                                         0.0.107                                                  rust-crate    (+1 duplicate)    
+uv-workspace-commands                                                                0.0.107                                                  rust-crate    (+1 duplicate)    
 v4l-utils                                                                            1.32.0-2                                                 alpm                            
 validate-npm-package-name                                                            8.0.0                                                    npm           (+1 duplicate)    
 vapoursynth                                                                          81                                                       python                          
