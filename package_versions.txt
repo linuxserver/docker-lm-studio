@@ -1,17 +1,17 @@
 NAME                                                                                 VERSION                                                  TYPE                           
 @agentclientprotocol/sdk                                                             2.1.0                                                    npm                             
-@ai-sdk/amazon-bedrock                                                               5.0.170                                                  npm                             
-@ai-sdk/anthropic                                                                    4.0.127                                                  npm                             
-@ai-sdk/gateway                                                                      4.0.178                                                  npm                             
-@ai-sdk/google                                                                       4.0.148                                                  npm                             
-@ai-sdk/google-vertex                                                                5.0.171                                                  npm                             
-@ai-sdk/mistral                                                                      4.0.106                                                  npm                             
-@ai-sdk/openai                                                                       4.0.143                                                  npm                             
-@ai-sdk/openai-compatible                                                            3.0.111                                                  npm                             
+@ai-sdk/amazon-bedrock                                                               5.0.172                                                  npm                             
+@ai-sdk/anthropic                                                                    4.0.128                                                  npm                             
+@ai-sdk/gateway                                                                      4.0.180                                                  npm                             
+@ai-sdk/google                                                                       4.0.149                                                  npm                             
+@ai-sdk/google-vertex                                                                5.0.172                                                  npm                             
+@ai-sdk/mistral                                                                      4.0.107                                                  npm                             
+@ai-sdk/openai                                                                       4.0.144                                                  npm                             
+@ai-sdk/openai-compatible                                                            3.0.112                                                  npm                             
 @ai-sdk/provider                                                                     3.0.19                                                   npm                             
 @ai-sdk/provider                                                                     4.0.43                                                   npm                             
 @ai-sdk/provider-utils                                                               4.0.69                                                   npm                             
-@ai-sdk/provider-utils                                                               5.0.98                                                   npm                             
+@ai-sdk/provider-utils                                                               5.0.99                                                   npm                             
 @anthropic-ai/sdk                                                                    0.137.0                                                  npm                             
 @anthropic-ai/sdk                                                                    0.82.0                                                   npm                             
 @aws-sdk/core                                                                        3.982.2                                                  npm                             
@@ -24,10 +24,10 @@ NAME                                                                            
 @aws-sdk/credential-provider-process                                                 3.972.91                                                 npm                             
 @aws-sdk/credential-provider-sso                                                     3.974.2                                                  npm                             
 @aws-sdk/credential-provider-web-identity                                            3.973.2                                                  npm                             
-@aws-sdk/credential-providers                                                        3.1195.0                                                 npm                             
+@aws-sdk/credential-providers                                                        3.1197.0                                                 npm                             
 @aws-sdk/nested-clients                                                              3.998.10                                                 npm                             
 @aws-sdk/signature-v4-multi-region                                                   3.996.53                                                 npm                             
-@aws-sdk/token-providers                                                             3.1195.0                                                 npm                             
+@aws-sdk/token-providers                                                             3.1197.0                                                 npm                             
 @aws-sdk/types                                                                       3.975.2                                                  npm                             
 @aws-sdk/xml-builder                                                                 3.972.45                                                 npm                             
 @aws/lambda-invoke-store                                                             0.3.0                                                    npm                             
@@ -52,6 +52,7 @@ NAME                                                                            
 @babel/traverse                                                                      8.1.3                                                    npm                             
 @babel/types                                                                         8.1.8                                                    npm                             
 @borewit/text-codec                                                                  0.2.3                                                    npm                             
+@borewit/text-codec                                                                  1.0.0                                                    npm                             
 @clack/core                                                                          1.6.0                                                    npm                             
 @clack/prompts                                                                       1.9.0                                                    npm                             
 @cline/agents                                                                        0.2.3                                                    npm           (+1 duplicate)    
@@ -71,16 +72,16 @@ NAME                                                                            
 @github/copilot                                                                      1.0.73                                                   npm                             
 @github/copilot-linux-x64                                                            1.0.84-4                                                 npm                             
 @google/genai                                                                        1.30.0                                                   npm                             
-@google/genai                                                                        2.32.0                                                   npm                             
+@google/genai                                                                        3.9.0                                                    npm                             
 @google/genai/node                                                                   UNKNOWN                                                  npm           (+1 duplicate)    
 @google/genai/web                                                                    UNKNOWN                                                  npm           (+1 duplicate)    
 @grammyjs/transformer-throttler                                                      1.2.1                                                    npm                             
-@grammyjs/types                                                                      5.0.0                                                    npm                             
+@grammyjs/types                                                                      5.2.0                                                    npm                             
 @grpc/grpc-js                                                                        1.14.4                                                   npm                             
 @grpc/proto-loader                                                                   0.8.0                                                    npm                             
 @homebridge/ciao                                                                     1.3.12                                                   npm                             
 @hono/node-server                                                                    1.19.17                                                  npm                             
-@hono/node-server                                                                    2.1.13                                                   npm           (+1 duplicate)    
+@hono/node-server                                                                    2.2.0                                                    npm           (+1 duplicate)    
 @humanwhocodes/gitignore-to-minimatch                                                1.0.2                                                    npm                             
 @isaacs/fs-minipass                                                                  4.0.1                                                    npm           (+1 duplicate)    
 @isaacs/string-locale-compare                                                        1.1.0                                                    npm           (+1 duplicate)    
@@ -139,92 +140,93 @@ NAME                                                                            
 @npmcli/query                                                                        5.0.0                                                    npm           (+1 duplicate)    
 @npmcli/redact                                                                       5.0.0                                                    npm           (+1 duplicate)    
 @npmcli/run-script                                                                   11.0.0                                                   npm           (+1 duplicate)    
-@openclaw/a2a                                                                        2026.12.17                                               npm                             
-@openclaw/admin-http-rpc                                                             2026.12.17                                               npm                             
-@openclaw/advisor                                                                    2026.12.17                                               npm                             
-@openclaw/agent-guidance                                                             2026.12.17                                               npm                             
-@openclaw/agentsapi                                                                  2026.12.17                                               npm                             
-@openclaw/ai                                                                         2026.12.17                                               npm                             
-@openclaw/alibaba-provider                                                           2026.12.17                                               npm                             
-@openclaw/anthropic-provider                                                         2026.12.17                                               npm                             
-@openclaw/apple-fm-provider                                                          2026.12.17                                               npm                             
-@openclaw/autoreview                                                                 2026.12.17                                               npm                             
-@openclaw/azure-speech                                                               2026.12.17                                               npm                             
-@openclaw/beam                                                                       2026.12.17                                               npm                             
-@openclaw/bifrost-provider                                                           2026.12.17                                               npm                             
-@openclaw/bonjour                                                                    2026.12.17                                               npm                             
-@openclaw/browser-plugin                                                             2026.12.17                                               npm                             
-@openclaw/canvas-plugin                                                              2026.12.17                                               npm                             
-@openclaw/clawrouter                                                                 2026.12.17                                               npm                             
-@openclaw/cloudflare                                                                 2026.12.17                                               npm                             
-@openclaw/code-mode-quickjs                                                          2026.12.17                                               npm                             
-@openclaw/copilot-proxy                                                              2026.12.17                                               npm                             
-@openclaw/crabbox-provider                                                           2026.12.17                                               npm                             
-@openclaw/cua-computer                                                               2026.12.17                                               npm                             
-@openclaw/deep-research                                                              2026.12.17                                               npm                             
-@openclaw/deepgram-provider                                                          2026.12.17                                               npm                             
-@openclaw/document-extract-plugin                                                    2026.12.17                                               npm                             
-@openclaw/elevenlabs-speech                                                          2026.12.17                                               npm                             
-@openclaw/fal-provider                                                               2026.12.17                                               npm                             
-@openclaw/file-transfer                                                              2026.12.17                                               npm                             
-@openclaw/fs-safe                                                                    0.28.2                                                   npm                             
-@openclaw/fs-safe-linux-x64-gnu                                                      0.28.2                                                   npm                             
-@openclaw/geolocation-plugin                                                         2026.12.17                                               npm                             
-@openclaw/github                                                                     2026.12.17                                               npm                             
-@openclaw/github-copilot-provider                                                    2026.12.17                                               npm                             
-@openclaw/google-plugin                                                              2026.12.17                                               npm                             
-@openclaw/huggingface-provider                                                       2026.12.17                                               npm                             
-@openclaw/image-generation-core                                                      2026.12.17                                               npm                             
-@openclaw/imap                                                                       2026.12.17                                               npm                             
-@openclaw/kie-provider                                                               2026.12.17                                               npm                             
-@openclaw/knowledge                                                                  2026.12.17                                               npm                             
-@openclaw/linux-node                                                                 2026.12.17                                               npm                             
-@openclaw/litellm-provider                                                           2026.12.17                                               npm                             
-@openclaw/llama-cpp-provider                                                         2026.12.17                                               npm                             
-@openclaw/llm-task                                                                   2026.12.17                                               npm                             
-@openclaw/llmman-provider                                                            2026.12.17                                               npm                             
-@openclaw/lmstudio-provider                                                          2026.12.17                                               npm                             
-@openclaw/logbook                                                                    2026.12.17                                               npm                             
-@openclaw/mcp-events                                                                 2026.12.17                                               npm                             
-@openclaw/mcp-relay                                                                  2026.12.17                                               npm                             
-@openclaw/memory-core                                                                2026.12.17                                               npm                             
-@openclaw/memory-wiki                                                                2026.12.17                                               npm                             
-@openclaw/microsoft-foundry                                                          2026.12.17                                               npm                             
-@openclaw/microsoft-speech                                                           2026.12.17                                               npm                             
-@openclaw/migrate-claude                                                             2026.12.17                                               npm                             
-@openclaw/migrate-hermes                                                             2026.12.17                                               npm                             
-@openclaw/minimax-provider                                                           2026.12.17                                               npm                             
-@openclaw/nvidia-provider                                                            2026.12.17                                               npm                             
-@openclaw/oc-path                                                                    2026.12.17                                               npm                             
-@openclaw/ollama-provider                                                            2026.12.17                                               npm                             
-@openclaw/omlx-provider                                                              2026.12.17                                               npm                             
-@openclaw/onepassword                                                                2026.12.17                                               npm                             
-@openclaw/openai-provider                                                            2026.12.17                                               npm                             
-@openclaw/opencode-go-provider                                                       2026.12.17                                               npm                             
-@openclaw/openrouter-provider                                                        2026.12.17                                               npm                             
-@openclaw/policy                                                                     2026.12.17                                               npm                             
+@openclaw/a2a                                                                        2026.12.21                                               npm                             
+@openclaw/admin-http-rpc                                                             2026.12.21                                               npm                             
+@openclaw/advisor                                                                    2026.12.21                                               npm                             
+@openclaw/agent-guidance                                                             2026.12.21                                               npm                             
+@openclaw/agentsapi                                                                  2026.12.21                                               npm                             
+@openclaw/ai                                                                         2026.12.21                                               npm                             
+@openclaw/alibaba-provider                                                           2026.12.21                                               npm                             
+@openclaw/anthropic-provider                                                         2026.12.21                                               npm                             
+@openclaw/apple-fm-provider                                                          2026.12.21                                               npm                             
+@openclaw/autoreview                                                                 2026.12.21                                               npm                             
+@openclaw/azure-speech                                                               2026.12.21                                               npm                             
+@openclaw/beam                                                                       2026.12.21                                               npm                             
+@openclaw/beam-clean-linux-x64                                                       0.3.2                                                    npm                             
+@openclaw/bifrost-provider                                                           2026.12.21                                               npm                             
+@openclaw/bonjour                                                                    2026.12.21                                               npm                             
+@openclaw/browser-plugin                                                             2026.12.21                                               npm                             
+@openclaw/canvas-plugin                                                              2026.12.21                                               npm                             
+@openclaw/clawrouter                                                                 2026.12.21                                               npm                             
+@openclaw/cloudflare                                                                 2026.12.21                                               npm                             
+@openclaw/code-mode-quickjs                                                          2026.12.21                                               npm                             
+@openclaw/copilot-proxy                                                              2026.12.21                                               npm                             
+@openclaw/crabbox-provider                                                           2026.12.21                                               npm                             
+@openclaw/cua-computer                                                               2026.12.21                                               npm                             
+@openclaw/deep-research                                                              2026.12.21                                               npm                             
+@openclaw/deepgram-provider                                                          2026.12.21                                               npm                             
+@openclaw/document-extract-plugin                                                    2026.12.21                                               npm                             
+@openclaw/elevenlabs-speech                                                          2026.12.21                                               npm                             
+@openclaw/fal-provider                                                               2026.12.21                                               npm                             
+@openclaw/file-transfer                                                              2026.12.21                                               npm                             
+@openclaw/fs-safe                                                                    0.29.1                                                   npm                             
+@openclaw/fs-safe-linux-x64-gnu                                                      0.29.1                                                   npm                             
+@openclaw/geolocation-plugin                                                         2026.12.21                                               npm                             
+@openclaw/github                                                                     2026.12.21                                               npm                             
+@openclaw/github-copilot-provider                                                    2026.12.21                                               npm                             
+@openclaw/google-plugin                                                              2026.12.21                                               npm                             
+@openclaw/huggingface-provider                                                       2026.12.21                                               npm                             
+@openclaw/image-generation-core                                                      2026.12.21                                               npm                             
+@openclaw/imap                                                                       2026.12.21                                               npm                             
+@openclaw/kie-provider                                                               2026.12.21                                               npm                             
+@openclaw/knowledge                                                                  2026.12.21                                               npm                             
+@openclaw/linux-node                                                                 2026.12.21                                               npm                             
+@openclaw/litellm-provider                                                           2026.12.21                                               npm                             
+@openclaw/llama-cpp-provider                                                         2026.12.21                                               npm                             
+@openclaw/llm-task                                                                   2026.12.21                                               npm                             
+@openclaw/llmman-provider                                                            2026.12.21                                               npm                             
+@openclaw/lmstudio-provider                                                          2026.12.21                                               npm                             
+@openclaw/logbook                                                                    2026.12.21                                               npm                             
+@openclaw/mcp-events                                                                 2026.12.21                                               npm                             
+@openclaw/mcp-relay                                                                  2026.12.21                                               npm                             
+@openclaw/memory-core                                                                2026.12.21                                               npm                             
+@openclaw/memory-wiki                                                                2026.12.21                                               npm                             
+@openclaw/microsoft-foundry                                                          2026.12.21                                               npm                             
+@openclaw/microsoft-speech                                                           2026.12.21                                               npm                             
+@openclaw/migrate-claude                                                             2026.12.21                                               npm                             
+@openclaw/migrate-hermes                                                             2026.12.21                                               npm                             
+@openclaw/minimax-provider                                                           2026.12.21                                               npm                             
+@openclaw/nvidia-provider                                                            2026.12.21                                               npm                             
+@openclaw/oc-path                                                                    2026.12.21                                               npm                             
+@openclaw/ollama-provider                                                            2026.12.21                                               npm                             
+@openclaw/omlx-provider                                                              2026.12.21                                               npm                             
+@openclaw/onepassword                                                                2026.12.21                                               npm                             
+@openclaw/openai-provider                                                            2026.12.21                                               npm                             
+@openclaw/opencode-go-provider                                                       2026.12.21                                               npm                             
+@openclaw/openrouter-provider                                                        2026.12.21                                               npm                             
+@openclaw/policy                                                                     2026.12.21                                               npm                             
 @openclaw/proc-safe                                                                  0.7.0                                                    npm                             
 @openclaw/proc-safe-linux-x64-gnu                                                    0.7.0                                                    npm                             
 @openclaw/proxyline                                                                  0.4.3                                                    npm                             
-@openclaw/reef                                                                       2026.12.17                                               npm                             
-@openclaw/requesty-provider                                                          2026.12.17                                               npm                             
-@openclaw/rerank-provider                                                            2026.12.17                                               npm                             
-@openclaw/runway-provider                                                            2026.12.17                                               npm                             
-@openclaw/senseaudio-provider                                                        2026.12.17                                               npm                             
-@openclaw/session-share                                                              2026.12.17                                               npm                             
-@openclaw/sglang-provider                                                            2026.12.17                                               npm                             
-@openclaw/skill-workshop                                                             2026.12.17                                               npm                             
-@openclaw/telegram                                                                   2026.12.17                                               npm                             
-@openclaw/together-provider                                                          2026.12.17                                               npm                             
-@openclaw/tts-local-cli                                                              2026.12.17                                               npm                             
-@openclaw/vault                                                                      2026.12.17                                               npm                             
-@openclaw/vllm-provider                                                              2026.12.17                                               npm                             
-@openclaw/web-readability-plugin                                                     2026.12.17                                               npm                             
-@openclaw/workboard                                                                  2026.12.17                                               npm                             
-@openclaw/x                                                                          2026.12.17                                               npm                             
-@openclaw/xai-plugin                                                                 2026.12.17                                               npm                             
+@openclaw/reef                                                                       2026.12.21                                               npm                             
+@openclaw/requesty-provider                                                          2026.12.21                                               npm                             
+@openclaw/rerank-provider                                                            2026.12.21                                               npm                             
+@openclaw/runway-provider                                                            2026.12.21                                               npm                             
+@openclaw/senseaudio-provider                                                        2026.12.21                                               npm                             
+@openclaw/session-share                                                              2026.12.21                                               npm                             
+@openclaw/sglang-provider                                                            2026.12.21                                               npm                             
+@openclaw/skill-workshop                                                             2026.12.21                                               npm                             
+@openclaw/telegram                                                                   2026.12.21                                               npm                             
+@openclaw/together-provider                                                          2026.12.21                                               npm                             
+@openclaw/tts-local-cli                                                              2026.12.21                                               npm                             
+@openclaw/vault                                                                      2026.12.21                                               npm                             
+@openclaw/vllm-provider                                                              2026.12.21                                               npm                             
+@openclaw/web-readability-plugin                                                     2026.12.21                                               npm                             
+@openclaw/workboard                                                                  2026.12.21                                               npm                             
+@openclaw/x                                                                          2026.12.21                                               npm                             
+@openclaw/xai-plugin                                                                 2026.12.21                                               npm                             
 @opencode-ai/sdk                                                                     1.19.6                                                   npm                             
-@opencode/cli                                                                        2.6.6                                                    npm                             
+@opencode/cli                                                                        2.6.7                                                    npm                             
 @openrouter/ai-sdk-provider                                                          3.1.0                                                    npm                             
 @opentelemetry/api                                                                   1.10.0                                                   npm                             
 @opentelemetry/api                                                                   1.9.0                                                    npm                             
@@ -330,7 +332,8 @@ NAME                                                                            
 @standard-schema/spec                                                                1.1.0                                                    npm                             
 @streamparser/json                                                                   0.0.21                                                   npm                             
 @tokenizer/inflate                                                                   0.6.1                                                    npm                             
-@tokenizer/token                                                                     1.0.0                                                    npm                             
+@tokenizer/token                                                                     0.3.0                                                    npm                             
+@tokenizer/token                                                                     1.0.0                                                    npm           (+1 duplicate)    
 @trycua/cua-driver                                                                   0.37.0                                                   npm                             
 @trycua/cua-driver-linux-x64-gnu                                                     0.37.0                                                   npm                             
 @tufjs/canonical-json                                                                2.0.0                                                    npm           (+1 duplicate)    
@@ -386,7 +389,7 @@ agent-base                                                                      
 agent-base                                                                           9.0.0                                                    npm           (+3 duplicates)   
 agentprofiles                                                                        0.2.0                                                    npm                             
 aho-corasick                                                                         1.1.4                                                    rust-crate    (+1 duplicate)    
-ai                                                                                   7.1.17                                                   npm                             
+ai                                                                                   7.1.20                                                   npm                             
 ai-prediction-api                                                                    1.0.0                                                    npm                             
 ai-sdk-provider-opencode-sdk                                                         3.0.8                                                    npm                             
 aider-install                                                                        0.2.0                                                    python                          
@@ -463,7 +466,7 @@ avahi                                                                           
 aws-lc-rs                                                                            1.19.0                                                   rust-crate    (+1 duplicate)    
 aws-lc-sys                                                                           0.47.0                                                   rust-crate    (+1 duplicate)    
 aws4fetch                                                                            1.0.20                                                   npm                             
-axios                                                                                1.22.0                                                   npm                             
+axios                                                                                1.23.0                                                   npm                             
 axoasset                                                                             2.0.1                                                    rust-crate    (+1 duplicate)    
 axoprocess                                                                           0.2.1                                                    rust-crate    (+1 duplicate)    
 axotag                                                                               0.3.0                                                    rust-crate    (+1 duplicate)    
@@ -480,7 +483,6 @@ base64ct                                                                        
 bash                                                                                 5.3.20-1                                                 alpm                            
 bash-completion                                                                      2.19.0-1                                                 alpm                            
 bat                                                                                  10.0.0                                                   npm                             
-beam-clean                                                                           UNKNOWN                                                  binary        (+1 duplicate)    
 benchmark                                                                            1.0.0                                                    npm           (+3 duplicates)   
 best-effort-json-parser                                                              1.2.1                                                    npm                             
 bignumber.js                                                                         9.3.1                                                    npm           (+2 duplicates)   
@@ -535,7 +537,7 @@ cap-std                                                                         
 cargo-util                                                                           0.2.32                                                   rust-crate    (+1 duplicate)    
 catatonit                                                                            0.2.1-2                                                  alpm                            
 cbc                                                                                  0.1.2                                                    rust-crate    (+1 duplicate)    
-cccl                                                                                 3.5.0-1                                                  alpm                            
+cccl                                                                                 3.6.1-1                                                  alpm                            
 cel.dev/expr                                                                         v0.25.2                                                  go-module                       
 certifi                                                                              2026.11.20                                               python                          
 cffi                                                                                 2.1.1                                                    python                          
@@ -611,6 +613,7 @@ content-disposition                                                             
 content-type                                                                         1.0.5                                                    npm           (+2 duplicates)   
 content-type                                                                         2.0.0                                                    npm           (+1 duplicate)    
 content-type                                                                         2.1.0                                                    npm           (+7 duplicates)   
+content-type                                                                         3.1.1                                                    npm                             
 continuation-local-storage                                                           3.2.1                                                    npm                             
 convertlit                                                                           1.8-13                                                   alpm                            
 cookie                                                                               0.7.2                                                    npm           (+2 duplicates)   
@@ -707,7 +710,7 @@ domutils                                                                        
 dotenv                                                                               10.0.0                                                   npm                             
 dotenv                                                                               18.0.10                                                  npm                             
 dotenvy                                                                              0.15.7                                                   rust-crate    (+1 duplicate)    
-double-conversion                                                                    3.4.0-1                                                  alpm                            
+double-conversion                                                                    3.4.0-2                                                  alpm                            
 duktape                                                                              2.7.0-7                                                  alpm                            
 dunce                                                                                1.0.5                                                    rust-crate    (+1 duplicate)    
 dunder-proto                                                                         1.0.1                                                    npm           (+2 duplicates)   
@@ -788,14 +791,14 @@ fftw                                                                            
 figures                                                                              6.1.0                                                    npm                             
 file                                                                                 5.48-1                                                   alpm                            
 file-type                                                                            22.3.0                                                   npm                             
-filelock                                                                             4.3.1.dev0+g54e61ea35.d20261221                          python                          
+filelock                                                                             4.3.4.dev0+ga646a48ad.d20261224                          python                          
 filesystem                                                                           2025.10.12-1                                             alpm                            
 filetime                                                                             0.2.29                                                   rust-crate    (+1 duplicate)    
 filippo.io/edwards25519                                                              v1.2.0                                                   go-module     (+1 duplicate)    
 finalhandler                                                                         2.1.1                                                    npm           (+2 duplicates)   
 findutils                                                                            4.11.0-1                                                 alpm                            
 fixedbitset                                                                          0.5.7                                                    rust-crate    (+1 duplicate)    
-flac                                                                                 1.5.0-1                                                  alpm                            
+flac                                                                                 1.5.0-2                                                  alpm                            
 flate2                                                                               1.1.11                                                   rust-crate    (+1 duplicate)    
 fn.name                                                                              1.1.0                                                    npm                             
 fnv                                                                                  1.0.7                                                    rust-crate    (+1 duplicate)    
@@ -852,7 +855,7 @@ getrandom                                                                       
 gettext                                                                              1.0-2                                                    alpm                            
 giflib                                                                               6.1.3-2                                                  alpm                            
 git                                                                                  10.0.0                                                   npm                             
-git                                                                                  2.56.1-1                                                 alpm                            
+git                                                                                  2.98.0-1                                                 alpm                            
 git-base                                                                             10.0.0                                                   npm                             
 github                                                                               0.0.1                                                    npm                             
 github-authentication                                                                0.0.2                                                    npm                             
@@ -1017,7 +1020,7 @@ github.com/mozillazg/go-httpheader                                              
 github.com/munnerz/goautoneg                                                         v0.0.0-20191010083416-a7dc8b61c822                       go-module                       
 github.com/oklog/run                                                                 v1.1.0                                                   go-module                       
 github.com/openbao/openbao/api/v2                                                    v2.6.0                                                   go-module                       
-github.com/openclaw/beam                                                             v0.1.0                                                   go-module     (+5 duplicates)   
+github.com/openclaw/beam                                                             v0.3.2                                                   go-module                       
 github.com/opencontainers/go-digest                                                  v1.0.0                                                   go-module                       
 github.com/opencontainers/image-spec                                                 v1.1.1                                                   go-module                       
 github.com/opentofu/hcl/v2                                                           v2.20.2-0.20260427110253-11bc5ebf0f63                    go-module                       
@@ -1061,7 +1064,7 @@ github.com/zclconf/go-cty                                                       
 github.com/zclconf/go-cty-debug                                                      v0.0.0-20240509010212-0d6042c53940                       go-module                       
 github.com/zclconf/go-cty-yaml                                                       v1.2.0                                                   go-module                       
 glib-networking                                                                      1:2.90.1-1                                               alpm                            
-glib2                                                                                2.90.2-1                                                 alpm                            
+glib2                                                                                2.90.3-1                                                 alpm                            
 glibc                                                                                2.44+r95+ga19add984c22-1                                 alpm                            
 glob                                                                                 0.3.4                                                    rust-crate    (+1 duplicate)    
 glob                                                                                 13.0.6                                                   npm           (+1 duplicate)    
@@ -1151,7 +1154,7 @@ gpm                                                                             
 graceful-fs                                                                          4.2.11                                                   npm           (+1 duplicate)    
 graceful-fs                                                                          4.2.12                                                   npm                             
 grafana-ansible-collection                                                           2.1.4                                                    npm                             
-grammy                                                                               1.46.0                                                   npm                             
+grammy                                                                               1.48.0                                                   npm                             
 graphene                                                                             1.10.8-2                                                 alpm                            
 graphite                                                                             1:1.3.15-1                                               alpm                            
 grep                                                                                 3.12-2                                                   alpm                            
@@ -1186,7 +1189,7 @@ hashbrown                                                                       
 hashbrown                                                                            0.15.5                                                   rust-crate    (+1 duplicate)    
 hashbrown                                                                            0.17.1                                                   rust-crate    (+1 duplicate)    
 hasown                                                                               2.0.4                                                    npm           (+2 duplicates)   
-hdf5                                                                                 2.3.0-1                                                  alpm                            
+hdf5                                                                                 2.3.1-1                                                  alpm                            
 hex                                                                                  0.4.3                                                    rust-crate    (+1 duplicate)    
 hicolor-icon-theme                                                                   0.18-1                                                   alpm                            
 hidapi                                                                               0.15.0-1                                                 alpm                            
@@ -1197,7 +1200,7 @@ hmac                                                                            
 hmac                                                                                 0.13.0                                                   rust-crate    (+1 duplicate)    
 homedir                                                                              0.3.6                                                    rust-crate    (+1 duplicate)    
 hono                                                                                 4.12.34                                                  npm                             
-hono                                                                                 4.13.27                                                  npm           (+1 duplicate)    
+hono                                                                                 4.13.28                                                  npm           (+1 duplicate)    
 hosted-git-info                                                                      10.1.1                                                   npm           (+2 duplicates)   
 html                                                                                 10.0.0                                                   npm                             
 html-escaper                                                                         3.0.3                                                    npm                             
@@ -1253,7 +1256,7 @@ ignore                                                                          
 ignore-walk                                                                          9.0.0                                                    npm           (+1 duplicate)    
 iio-sensor-proxy                                                                     3.9-1                                                    alpm                            
 image                                                                                0.25.10                                                  rust-crate    (+1 duplicate)    
-imath                                                                                3.2.3-1                                                  alpm                            
+imath                                                                                3.2.3-2                                                  alpm                            
 immediate                                                                            3.0.6                                                    npm                             
 import-in-the-middle                                                                 2.0.6                                                    npm                             
 import-meta-resolve                                                                  4.2.0                                                    npm                             
@@ -1279,7 +1282,7 @@ ip-address                                                                      
 ip-address                                                                           10.7.8                                                   npm           (+1 duplicate)    
 ipaddr.js                                                                            1.9.1                                                    npm           (+2 duplicates)   
 ipnet                                                                                2.12.0                                                   rust-crate    (+1 duplicate)    
-iproute2                                                                             7.3.0-1                                                  alpm                            
+iproute2                                                                             7.4.0-1                                                  alpm                            
 iptables                                                                             1:1.8.13-1                                               alpm                            
 iputils                                                                              20250605-1                                               alpm                            
 ipynb                                                                                10.0.0                                                   npm                             
@@ -1306,7 +1309,7 @@ jaraco-collections                                                              
 jaraco-context                                                                       5.3.0                                                    python        (+1 duplicate)    
 jaraco-functools                                                                     4.0.1                                                    python        (+1 duplicate)    
 jaraco-text                                                                          3.12.1                                                   python        (+1 duplicate)    
-jarhdf5                                                                              2.3.0                                                    java-archive                    
+jarhdf5                                                                              2.3.1                                                    java-archive                    
 java                                                                                 10.0.0                                                   npm                             
 javascript                                                                           10.0.0                                                   npm                             
 jbigkit                                                                              2.2-1                                                    alpm                            
@@ -1448,7 +1451,7 @@ less                                                                            
 libaccounts-glib                                                                     1.27-3                                                   alpm                            
 libaccounts-qt                                                                       1.17-2                                                   alpm                            
 libaec                                                                               1.1.8-1                                                  alpm                            
-libarchive                                                                           3.8.11-2                                                 alpm                            
+libarchive                                                                           3.8.12-2                                                 alpm                            
 libasan                                                                              16.2.1+r23+gd564253eb6c8-1                               alpm                            
 libass                                                                               0.17.5-1                                                 alpm                            
 libassuan                                                                            3.0.0-1                                                  alpm                            
@@ -1456,7 +1459,7 @@ libasyncns                                                                      
 libatasmart                                                                          0.19-8                                                   alpm                            
 libatomic                                                                            16.2.1+r23+gd564253eb6c8-1                               alpm                            
 libavc1394                                                                           0.5.4-7                                                  alpm                            
-libb2                                                                                0.98.1-3                                                 alpm                            
+libb2                                                                                0.98.1-4                                                 alpm                            
 libblake3                                                                            1.8.7-1                                                  alpm                            
 libblockdev                                                                          3.6.0-1                                                  alpm                            
 libblockdev-crypto                                                                   3.6.0-1                                                  alpm                            
@@ -1550,7 +1553,7 @@ libnftnl                                                                        
 libnghttp2                                                                           1.72.0-1                                                 alpm                            
 libnghttp3                                                                           1.20.0-1                                                 alpm                            
 libngtcp2                                                                            1.27.0-1                                                 alpm                            
-libnl                                                                                3.12.0-1                                                 alpm                            
+libnl                                                                                3.12.0-2                                                 alpm                            
 libnotify                                                                            0.8.9-1                                                  alpm                            
 libnpmaccess                                                                         11.0.0                                                   npm           (+1 duplicate)    
 libnpmdiff                                                                           9.0.4                                                    npm                             
@@ -1583,7 +1586,7 @@ libplasma                                                                       
 libplist                                                                             2.7.0-3                                                  alpm                            
 libpng                                                                               1.6.59-1                                                 alpm                            
 libppd                                                                               2.1.1-2                                                  alpm                            
-libproxy                                                                             0.5.12-1                                                 alpm                            
+libproxy                                                                             0.5.12-2                                                 alpm                            
 libpsl                                                                               0.21.5-2                                                 alpm                            
 libpulse                                                                             17.0+r134+g77d25a1e6-2                                   alpm                            
 libqaccessibilityclient-qt6                                                          0.6.0-4                                                  alpm                            
@@ -1636,7 +1639,7 @@ libvdpau                                                                        
 libverto                                                                             0.3.2-6                                                  alpm                            
 libvips                                                                              8.19.0-1                                                 alpm                            
 libvorbis                                                                            1.3.7-4                                                  alpm                            
-libvpl                                                                               2.17.0-1                                                 alpm                            
+libvpl                                                                               2.18.0-1                                                 alpm                            
 libvpx                                                                               1.17.0-1                                                 alpm                            
 libwacom                                                                             2.20.1-1                                                 alpm                            
 libwbclient                                                                          2:4.25.4-1                                               alpm                            
@@ -1712,7 +1715,7 @@ long                                                                            
 loose-envify                                                                         1.4.0                                                    npm                             
 lru-cache                                                                            11.1.0                                                   npm                             
 lru-cache                                                                            11.5.2                                                   npm           (+1 duplicate)    
-lru-cache                                                                            11.6.4                                                   npm                             
+lru-cache                                                                            11.6.6                                                   npm                             
 lru-slab                                                                             0.1.2                                                    rust-crate    (+1 duplicate)    
 lua                                                                                  10.0.0                                                   npm                             
 lua                                                                                  5.5.1-1                                                  alpm                            
@@ -1725,6 +1728,7 @@ mariadb-clients                                                                 
 mariadb-libs                                                                         13.1.2-1                                                 alpm                            
 markdown                                                                             30.0.0                                                   npm                             
 markdown-it                                                                          14.2.0                                                   npm                             
+markdown-it-emoji                                                                    3.1.0                                                    npm                             
 markdown-language-features                                                           10.0.0                                                   npm                             
 markdown-math                                                                        10.0.0                                                   npm                             
 marked                                                                               18.0.11                                                  npm                             
@@ -1742,13 +1746,14 @@ media-player-info                                                               
 media-preview                                                                        10.0.0                                                   npm                             
 media-typer                                                                          1.1.0                                                    npm                             
 media-typer                                                                          1.1.1                                                    npm           (+1 duplicate)    
+media-typer                                                                          2.0.0                                                    npm                             
 memchr                                                                               2.8.3                                                    rust-crate    (+1 duplicate)    
 memmap2                                                                              0.9.10                                                   rust-crate    (+1 duplicate)    
 merge-conflict                                                                       10.0.0                                                   npm                             
 merge-descriptors                                                                    2.0.0                                                    npm           (+2 duplicates)   
 merge-stream                                                                         2.0.0                                                    npm                             
 mermaid-markdown-features                                                            10.0.0                                                   npm                             
-mesa                                                                                 1:26.3.2-2                                               alpm                            
+mesa                                                                                 1:26.3.3-1                                               alpm                            
 microsoft-authentication                                                             0.0.1                                                    npm                             
 miette                                                                               7.6.0                                                    rust-crate    (+1 duplicate)    
 milou                                                                                6.8.4-1                                                  alpm                            
@@ -1787,6 +1792,7 @@ ms                                                                              
 msgspec                                                                              0.23.0                                                   python                          
 mtdev                                                                                1.1.7-1                                                  alpm                            
 munge                                                                                0.4.7                                                    rust-crate    (+1 duplicate)    
+music-metadata                                                                       12.8.5                                                   npm                             
 mute-stream                                                                          4.0.0                                                    npm           (+1 duplicate)    
 mvdan.cc/editorconfig                                                                v0.3.0                                                   go-module                       
 mvdan.cc/sh/v3                                                                       v3.13.1                                                  go-module                       
@@ -1869,14 +1875,14 @@ on-finished                                                                     
 once                                                                                 1.4.0                                                    npm           (+2 duplicates)   
 once_cell                                                                            1.21.4                                                   rust-crate    (+1 duplicate)    
 one-time                                                                             1.0.0                                                    npm                             
-onetbb                                                                               2023.2.0-1                                               alpm                            
+onetbb                                                                               2023.3.0-1                                               alpm                            
 onetime                                                                              5.1.2                                                    npm                             
 oniguruma                                                                            6.9.10-3                                                 alpm                            
 openai                                                                               7.68.0                                                   npm                             
 openai-harmony                                                                       0.0.3+lmstudio                                           python        (+2 duplicates)   
 openbsd-netcat                                                                       1.239_1-1                                                alpm                            
 opencl-nvidia                                                                        620.85.02-1                                              alpm                            
-openclaw                                                                             2026.12.17                                               npm                             
+openclaw                                                                             2026.12.21                                               npm                             
 opencore-amr                                                                         0.1.6-2                                                  alpm                            
 openexr                                                                              3.5.5-1                                                  alpm                            
 openh264                                                                             2.7.0-1                                                  alpm                            
@@ -1910,7 +1916,7 @@ pacman-mirrorlist                                                               
 pacote                                                                               22.0.0                                                   npm                             
 pacote                                                                               22.0.1                                                   npm                             
 pako                                                                                 1.0.11                                                   npm                             
-pam                                                                                  1.7.3-1                                                  alpm                            
+pam                                                                                  1.7.4-1                                                  alpm                            
 pambase                                                                              20260616-1                                               alpm                            
 pango                                                                                1:1.59.0-1                                               alpm                            
 papaya                                                                               0.2.5                                                    rust-crate    (+1 duplicate)    
@@ -1977,9 +1983,9 @@ plasma-desktop                                                                  
 plasma-integration                                                                   6.8.4-1                                                  alpm                            
 plasma-workspace                                                                     6.8.4-1                                                  alpm                            
 plasma5support                                                                       6.8.4-1                                                  alpm                            
-platformdirs                                                                         4.15.1                                                   python                          
+platformdirs                                                                         4.16.0                                                   python                          
 platformdirs                                                                         4.2.2                                                    python        (+1 duplicate)    
-playwright-core                                                                      1.64.1                                                   npm                             
+playwright-core                                                                      1.66.0                                                   npm                             
 polkit                                                                               128-2                                                    alpm                            
 polkit-kde-agent                                                                     6.8.4-1                                                  alpm                            
 polkit-qt6                                                                           0.201.1-1                                                alpm                            
@@ -2014,8 +2020,8 @@ promise-all-reject-late                                                         
 promise-call-limit                                                                   3.0.2                                                    npm           (+1 duplicate)    
 prompt                                                                               10.0.0                                                   npm                             
 promzard                                                                             4.0.0                                                    npm           (+1 duplicate)    
-protobuf                                                                             37.0-1                                                   alpm                            
-protobuf-c                                                                           1.5.2-17                                                 alpm                            
+protobuf                                                                             37.1-1                                                   alpm                            
+protobuf-c                                                                           1.5.2-18                                                 alpm                            
 protobufjs                                                                           7.6.5                                                    npm                             
 protobufjs                                                                           7.6.6                                                    npm           (+1 duplicate)    
 proxy-addr                                                                           2.0.7                                                    npm                             
@@ -2037,16 +2043,16 @@ python                                                                          
 python                                                                               3.14.10-1                                                alpm                            
 python-cffi                                                                          2.1.1-1                                                  alpm                            
 python-cryptography                                                                  51.0.1-1                                                 alpm                            
-python-discovery                                                                     1.9.14                                                   python                          
+python-discovery                                                                     1.9.16                                                   python                          
 python-distlib                                                                       0.4.5-1                                                  alpm                            
-python-filelock                                                                      4.3.0-1                                                  alpm                            
+python-filelock                                                                      4.3.3-1                                                  alpm                            
 python-gobject                                                                       3.58.2-1                                                 alpm                            
 python-jinja                                                                         1:3.1.6-3                                                alpm                            
 python-markupsafe                                                                    3.0.4-1                                                  alpm                            
 python-packaging                                                                     26.4-1                                                   alpm                            
-python-platformdirs                                                                  4.15.1-1                                                 alpm                            
+python-platformdirs                                                                  4.16.0-1                                                 alpm                            
 python-pycparser                                                                     3.12-1                                                   alpm                            
-python-python-discovery                                                              1.9.14-1                                                 alpm                            
+python-python-discovery                                                              1.9.16-1                                                 alpm                            
 python-resolvelib                                                                    1.2.1-2                                                  alpm                            
 python-typing_extensions                                                             4.16.0-1                                                 alpm                            
 python-virtualenv                                                                    21.14.7-1                                                alpm                            
@@ -2148,7 +2154,7 @@ rsync                                                                           
 rubberband                                                                           4.0.0-2                                                  alpm                            
 ruby                                                                                 10.0.0                                                   npm                             
 rust                                                                                 10.0.0                                                   npm                             
-rust                                                                                 1:1.100.1-2                                              alpm                            
+rust                                                                                 1:1.101.0-1                                              alpm                            
 rust-ini                                                                             0.21.3                                                   rust-crate    (+1 duplicate)    
 rustc-hash                                                                           2.1.3                                                    rust-crate    (+1 duplicate)    
 rusticata-macros                                                                     4.1.0                                                    rust-crate    (+1 duplicate)    
@@ -2285,7 +2291,7 @@ stdlib                                                                          
 stdlib                                                                               go1.25.7                                                 go-module                       
 stdlib                                                                               go1.26.1                                                 go-module                       
 stdlib                                                                               go1.26.1-X:nodwarf5                                      go-module                       
-stdlib                                                                               go1.26.11                                                go-module     (+5 duplicates)   
+stdlib                                                                               go1.26.12                                                go-module                       
 stdlib                                                                               go1.27.4                                                 go-module     (+1 duplicate)    
 stdlib                                                                               go1.27.4-X:nodwarf5                                      go-module                       
 string-width                                                                         4.2.3                                                    npm           (+2 duplicates)   
@@ -2296,7 +2302,7 @@ strip-ansi-escapes                                                              
 strip-final-newline                                                                  2.0.0                                                    npm                             
 strip-final-newline                                                                  4.0.0                                                    npm                             
 strsim                                                                               0.11.1                                                   rust-crate    (+1 duplicate)    
-strtok3                                                                              10.10.1                                                  npm                             
+strtok3                                                                              10.11.0                                                  npm                             
 subtle                                                                               2.6.1                                                    rust-crate    (+1 duplicate)    
 sudo                                                                                 1.9.17.p2-7                                              alpm                            
 supports-color                                                                       10.2.2                                                   npm           (+1 duplicate)    
@@ -2309,8 +2315,8 @@ sync_wrapper                                                                    
 syndication                                                                          6.33.0-1                                                 alpm                            
 synstructure                                                                         0.13.2                                                   rust-crate    (+1 duplicate)    
 syntax-highlighting                                                                  6.33.0-1                                                 alpm                            
-systemd                                                                              262.3-1                                                  alpm                            
-systemd-libs                                                                         262.3-1                                                  alpm                            
+systemd                                                                              263-1                                                    alpm                            
+systemd-libs                                                                         263-1                                                    alpm                            
 systemsettings                                                                       6.8.4-1                                                  alpm                            
 tabbable                                                                             5.3.3                                                    npm                             
 taglib                                                                               2.3.2-1                                                  alpm                            
@@ -2323,7 +2329,7 @@ tar-codec                                                                       
 tar-framing                                                                          0.0.21                                                   rust-crate    (+1 duplicate)    
 target-lexicon                                                                       0.13.6                                                   rust-crate    (+1 duplicate)    
 tas-client                                                                           0.4.6                                                    npm                             
-tbb                                                                                  2023.2.0                                                 python                          
+tbb                                                                                  2023.3.0                                                 python                          
 tdb                                                                                  1.4.16-1                                                 alpm                            
 tempfile                                                                             3.27.0                                                   rust-crate    (+1 duplicate)    
 terminal-suggest                                                                     1.0.1                                                    npm                             
@@ -2357,7 +2363,7 @@ tinyvec                                                                         
 tinyvec_macros                                                                       0.1.1                                                    rust-crate    (+1 duplicate)    
 tmux                                                                                 3.8_a-1                                                  alpm                            
 toidentifier                                                                         1.0.1                                                    npm           (+2 duplicates)   
-token-types                                                                          6.2.1                                                    npm                             
+token-types                                                                          6.2.2                                                    npm                             
 tokio                                                                                1.54.1                                                   rust-crate    (+1 duplicate)    
 tokio-rustls                                                                         0.26.6                                                   rust-crate    (+1 duplicate)    
 tokio-stream                                                                         0.1.19                                                   rust-crate    (+1 duplicate)    
@@ -2535,8 +2541,8 @@ vary                                                                            
 vb                                                                                   10.0.0                                                   npm                             
 verror                                                                               1.10.1                                                   npm                             
 vid.stab                                                                             1.1.2-1                                                  alpm                            
-vim                                                                                  9.2.1453-1                                               alpm                            
-vim-runtime                                                                          9.2.1453-1                                               alpm                            
+vim                                                                                  9.2.1571-1                                               alpm                            
+vim-runtime                                                                          9.2.1571-1                                               alpm                            
 virtualenv                                                                           21.14.7                                                  python                          
 vmaf                                                                                 3.2.1-1                                                  alpm                            
 voca                                                                                 1.4.1                                                    npm                             
@@ -2554,9 +2560,9 @@ vte-common                                                                      
 vte3                                                                                 0.84.3-1                                                 alpm                            
 vulkan-headers                                                                       1:1.4.370.0-1                                            alpm                            
 vulkan-icd-loader                                                                    1.4.370.0-1                                              alpm                            
-vulkan-intel                                                                         1:26.3.2-2                                               alpm                            
-vulkan-mesa-implicit-layers                                                          1:26.3.2-2                                               alpm                            
-vulkan-radeon                                                                        1:26.3.2-2                                               alpm                            
+vulkan-intel                                                                         1:26.3.3-1                                               alpm                            
+vulkan-mesa-implicit-layers                                                          1:26.3.3-1                                               alpm                            
+vulkan-radeon                                                                        1:26.3.3-1                                               alpm                            
 vulkan-tools                                                                         1.4.370.0-1                                              alpm                            
 wait-timeout                                                                         0.2.1                                                    rust-crate    (+1 duplicate)    
 walk-up-path                                                                         4.0.0                                                    npm           (+1 duplicate)    
@@ -2584,6 +2590,7 @@ which                                                                           
 which                                                                                7.0.0                                                    npm           (+2 duplicates)   
 which                                                                                8.0.6                                                    rust-crate    (+1 duplicate)    
 which-command                                                                        0.1.0                                                    npm                             
+win-guid                                                                             0.2.1                                                    npm                             
 windows-security-helper.exe                                                          0.0.0.0                                                  dotnet        (+1 duplicate)    
 winnow                                                                               1.0.3                                                    rust-crate    (+1 duplicate)    
 winston                                                                              3.19.0                                                   npm                             
